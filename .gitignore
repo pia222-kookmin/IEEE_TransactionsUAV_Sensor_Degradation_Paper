@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Local data & raw files (Reproducible artifacts tracked via hash, raw files excluded)
+data/raw/
+data/derived/
+data/artifacts/
+data/*.db
+data/*.sqlite
+data/*cookie*
+data/*.txt
+data/telemetry/*.zip
+data/telemetry/*.csv
+data/telemetry/*.bin
+*.zip
+*.tar*
+*.7z
+*.rar
+*.bin
+*.gz
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE files
+.vscode/
+.idea/
+# Logs
+logs/
+*.log

@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자율형 AI 연구 파이프라인 아키텍처 | 대화형 인포그래픽</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              900: '#134e4a',
+            },
+            accent: {
+              blue: '#2563eb',
+              indigo: '#4f46e5',
+              purple: '#9333ea',
+              amber: '#d97706',
+              emerald: '#059669',
+              rose: '#e11d48'
+            },
+            dark: {
+              base: '#0f172a',
+              card: '#1e293b',
+              border: '#334155'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .chart-container {
+      position: relative;
+      width: 100%;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      height: 320px;
+      max-height: 380px;
+    }
+    @media (min-width: 768px) {
+      .chart-container {
+        height: 350px;
+      }
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body class="bg-dark-base text-slate-100 font-sans antialiased min-h-screen selection:bg-brand-500 selection:text-white">
+
+  <header class="border-b border-dark-border bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="p-2.5 bg-gradient-to-tr from-brand-600 to-accent-indigo rounded-xl text-xl shadow-lg shadow-brand-500/20">🤖</span>
+        <div>
+          <h1 class="text-xl md:text-2xl font-bold tracking-tight text-white flex items-center gap-2">
+            자율형 AI 연구 파이프라인
+            <span class="text-xs px-2 py-0.5 rounded-full bg-brand-500/20 text-brand-500 border border-brand-500/30">IEEE Target Grade</span>
+          </h1>
+          <p class="text-xs text-slate-400">다중 에이전트 아키텍처, 계층형 메모리 & 6차원 연구 공백(Gap) 스코어링 엔진</p>
+        </div>
+      </div>
+      
+      <nav class="flex items-center gap-1 bg-slate-800/80 p-1 rounded-xl border border-dark-border text-xs">
+        <a href="#overview" class="px-3 py-1.5 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">개요</a>
+        <a href="#pipeline" class="px-3 py-1.5 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">8단계 워크플로우</a>
+        <a href="#memory" class="px-3 py-1.5 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">메모리 & 비용</a>
+        <a href="#gap-scoring" class="px-3 py-1.5 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">6차원 아이디어 랭킹</a>
+        <a href="#deliverables" class="px-3 py-1.5 rounded-lg font-medium text-slate-300 hover:text-white hover:bg-slate-700 transition-all">최종 산출물</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+
+    <section id="overview" class="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 border border-dark-border rounded-2xl p-6 md:p-8 relative overflow-hidden shadow-2xl">
+      <div class="max-w-3xl space-y-4">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-indigo/10 border border-accent-indigo/30 text-accent-indigo text-xs font-semibold">
+          <span>⚡ 고성능 자율 연구 시스템 (High-Throughput Autonomous Research System)</span>
+        </div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight leading-tight">
+          자연어 연구 의도를 게재 가능한 IEEE 수준 연구로 자동 변환
+        </h2>
+        <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+          7대 다중 소스 문헌 수집기, 4개 계층 장기 벡터/그래프/관계형 메모리, 5개 전문 에이전트, 독창성 탐색을 위한 6차원 의사결정 매트릭스를 통합한 엔드투엔드 자율 연구 프레임워크입니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mt-8 pt-6 border-t border-dark-border">
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">수집 목표 문헌</span>
+          <span class="text-2xl font-bold text-brand-500 mt-1 block">100+ 편</span>
+          <span class="text-[10px] text-emerald-400 mt-0.5 block">100% 무손실 중복 제거</span>
+        </div>
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">API 수집기</span>
+          <span class="text-2xl font-bold text-accent-indigo mt-1 block">7대 소스</span>
+          <span class="text-[10px] text-slate-400 mt-0.5 block">arXiv, IEEE, S2 등</span>
+        </div>
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">LLM 비용 절감</span>
+          <span class="text-2xl font-bold text-accent-emerald mt-1 block">70% 로컬 처리</span>
+          <span class="text-[10px] text-emerald-400 mt-0.5 block">$0 로컬 모델 티어</span>
+        </div>
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">메모리 계층</span>
+          <span class="text-2xl font-bold text-accent-purple mt-1 block">4대 계층</span>
+          <span class="text-[10px] text-slate-400 mt-0.5 block">Vector + KG + Relational</span>
+        </div>
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">에이전트 네트워크</span>
+          <span class="text-2xl font-bold text-accent-amber mt-1 block">5개 역할</span>
+          <span class="text-[10px] text-slate-400 mt-0.5 block">Scout ~ Peer Reviewer</span>
+        </div>
+        <div class="bg-slate-800/60 p-4 rounded-xl border border-dark-border">
+          <span class="text-xs text-slate-400 font-medium block">공백 평가 기준</span>
+          <span class="text-2xl font-bold text-accent-rose mt-1 block">6차원 지표</span>
+          <span class="text-[10px] text-slate-400 mt-0.5 block">가중치 아이디어 랭킹</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline" class="space-y-6">
+      <div class="space-y-2">
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+          <span>🔄</span> 엔드투엔드 자율 연구 파이프라인 아키텍처
+        </h3>
+        <p class="text-slate-400 text-sm">
+          초기 연구 주제 설정부터 문헌 수집, 심층 독해, 장기 기억 앵커링, 다중 에이전트 협업, 교육적 해설, 제안서 발행까지의 단계별 프로세스입니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-slate-800 text-slate-300 rounded border border-slate-700">Phase 00</span>
+            <span class="text-xs text-brand-500 font-semibold">사용자 입력</span>
+          </div>
+          <h4 class="text-base font-bold text-white">연구 맥락 초기화</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            자연어 연구 주제, 데이터 특성(모달리티, 해상도, 하드웨어 제약), 목표 저널 범위를 입력받아 파이프라인 맥락을 설정합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-brand-500">✔</span> 모달리티 & 하드웨어 제약 검증</div>
+            <div class="flex items-center gap-1.5"><span class="text-brand-500">✔</span> 목표 IEEE 저널 범위 설정</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-brand-500/10 text-brand-500 rounded border border-brand-500/30">Phase 01</span>
+            <span class="text-xs text-slate-400 font-medium">4개 트랙 확장</span>
+          </div>
+          <h4 class="text-base font-bold text-white">지능형 쿼리 확장 & 수집</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            입력 쿼리를 4개 트랙으로 자동 확장하고, 7대 오픈 API에서 SimHash 및 DOI 무손실 중복 제거 수집을 실행합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-brand-500">✔</span> arXiv, Crossref, OpenAlex 수집</div>
+            <div class="flex items-center gap-1.5"><span class="text-brand-500">✔</span> IEEE Fit 스코어링 평가</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-accent-indigo/10 text-accent-indigo rounded border border-accent-indigo/30">Phase 02/08</span>
+            <span class="text-xs text-slate-400 font-medium">비동기 배치 처리</span>
+          </div>
+          <h4 class="text-base font-bold text-white">대용량 배치 독해 파이프라인</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            `aiohttp` 기반 비동기 병렬 다운로드와 Tier 1(핵심 30% 심층 분해) 및 Tier 2(배경 70% 비용 0원 로컬 LLM) 분할 처리를 진행합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-accent-indigo">✔</span> 12개 핵심 요소 구조화 분해</div>
+            <div class="flex items-center gap-1.5"><span class="text-accent-indigo">✔</span> LaTeX 수식 전문 파싱</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-accent-purple/10 text-accent-purple rounded border border-accent-purple/30">Phase 03</span>
+            <span class="text-xs text-slate-400 font-medium">RAG & 앵커링</span>
+          </div>
+          <h4 class="text-base font-bold text-white">4대 계층 연구 메모리</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Vector DB, SQLite 메타데이터, Knowledge Graph, 1:1 원문 단락 앵커링을 결합한 다중 모달 지식 저장소를 구축합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-accent-purple">✔</span> Qdrant + Neo4j Graph 통합</div>
+            <div class="flex items-center gap-1.5"><span class="text-accent-purple">✔</span> 환각(Hallucination) 0% 검증</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-accent-amber/10 text-accent-amber rounded border border-accent-amber/30">Phase 04/05</span>
+            <span class="text-xs text-slate-400 font-medium">다중 에이전트</span>
+          </div>
+          <h4 class="text-base font-bold text-white">ResearchState 엔진</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Scout, Analyst, Evidence, Synthesizer, Peer Reviewer 에이전트 간 오케스트레이션과 실시간 상태 체크포인트를 관리합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-accent-amber">✔</span> LangGraph 기반 상태 관리</div>
+            <div class="flex items-center gap-1.5"><span class="text-accent-amber">✔</span> 실시간 JSON 체크포인트 저장</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-accent-emerald/10 text-accent-emerald rounded border border-accent-emerald/30">Phase 06</span>
+            <span class="text-xs text-slate-400 font-medium">개인 연구 튜터</span>
+          </div>
+          <h4 class="text-base font-bold text-white">교육 패키지 생성</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            직관적 비유부터 실행 가능한 PyTorch 학습 스크립트까지 8단계 교육적 해설 패키지를 생성합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-accent-emerald">✔</span> 8단계 분류체계 해설</div>
+            <div class="flex items-center gap-1.5"><span class="text-accent-emerald">✔</span> 맞춤형 Data Loader 구성</div>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-xl p-5 hover:border-brand-500/50 transition-all space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-accent-rose/10 text-accent-rose rounded border border-accent-rose/30">Phase 07</span>
+            <span class="text-xs text-slate-400 font-medium">공백 탐색</span>
+          </div>
+          <h4 class="text-base font-bold text-white">연구 공백 탐색 에이전트</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            100+편 대상 7대 요소 비교 매트릭스 분석, 4단계 Gap 감지 및 6차원 가중 제안서를 선정합니다.
+          </p>
+          <div class="pt-2 border-t border-slate-800 text-[11px] text-slate-400 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-accent-rose">✔</span> 방법론/제약 조건 블라인드스팟 탐색</div>
+            <div class="flex items-center gap-1.5"><span class="text-accent-rose">✔</span> 1위 아이디어 제안서 발행</div>
+          </div>
+        </div>
+
+        <div class="bg-gradient-to-br from-brand-900/40 to-slate-900 border border-brand-500/40 rounded-xl p-5 space-y-3 relative group">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold px-2 py-1 bg-brand-500/20 text-brand-400 rounded border border-brand-500/40">최종 산출물</span>
+            <span class="text-xs text-brand-400 font-medium">IEEE 게재 가능</span>
+          </div>
+          <h4 class="text-base font-bold text-white">시스템 최종 결과물</h4>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            가중 랭킹 1위 연구 제안서, 바로 실행 가능한 PyTorch 모델 코드, 자가진단 퀴즈, 구조화된 인용 매트릭스를 제공합니다.
+          </p>
+          <div class="pt-2 border-t border-brand-500/20 text-[11px] text-slate-300 space-y-1">
+            <div class="flex items-center gap-1.5"><span class="text-brand-400">🚀</span> 완성형 논문 Draft 패키지</div>
+            <div class="flex items-center gap-1.5"><span class="text-brand-400">🚀</span> 모듈형 딥러닝 코드베이스</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="memory" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      
+      <div class="bg-dark-card border border-dark-border rounded-2xl p-6 flex flex-col justify-between">
+        <div class="space-y-2 mb-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+              <span>🌐</span> 다중 소스 수집 & 트랙 확장
+            </h3>
+            <span class="text-xs text-slate-400">100+ 편 수집 완료</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Context Harvester가 자연어 의도를 4개 전용 검색 트랙(주제, 벤치마크, SOTA 모델, 저널)으로 확장하여 7대 오픈 DB에서 수집합니다.
+          </p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="harvestingChart"></canvas>
+        </div>
+
+        <div class="mt-4 pt-4 border-t border-dark-border text-xs text-slate-400 flex justify-between items-center">
+          <span>중복 제거 알고리즘: <strong class="text-slate-200">SimHash + DOI Normalization</strong></span>
+          <span class="text-brand-500 font-medium">100% 무손실</span>
+        </div>
+      </div>
+
+      <div class="bg-dark-card border border-dark-border rounded-2xl p-6 flex flex-col justify-between">
+        <div class="space-y-2 mb-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-bold text-white flex items-center gap-2">
+              <span>💰</span> 계층형 LLM 전략 & 토큰 비용 최적화
+            </h3>
+            <span class="text-xs text-emerald-400 font-medium">Tier 2 로컬 LLM 비용 $0</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            핵심 문헌(30%)은 Claude 3.5 Sonnet / GPT-4o를 통해 12요소 심층 추출을 진행하고, 배경 문헌(70%)은 로컬 Llama-3 / vLLM으로 처리하여 비용을 극대화하여 절감합니다.
+          </p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="costTierChart"></canvas>
+        </div>
+
+        <div class="mt-4 pt-4 border-t border-dark-border text-xs text-slate-400 flex justify-between items-center">
+          <span>Tier 1 (핵심 심층): <strong class="text-indigo-400">30편</strong></span>
+          <span>Tier 2 (배경 요약): <strong class="text-brand-400">70편 (Ollama $0)</strong></span>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="bg-dark-card border border-dark-border rounded-2xl p-6 md:p-8 space-y-6">
+      <div class="space-y-2">
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+          <span>🧠</span> 4대 계층 연구 메모리 아키텍처
+        </h3>
+        <p class="text-slate-400 text-sm">
+          관계형 DB, 고밀도 벡터 검색, 지식 그래프 토폴로지, 1:1 단락 증거 맵을 통해 엄격한 사실적 정확성과 양방향 무결성을 보장합니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        
+        <div class="bg-slate-900/80 p-5 rounded-xl border border-dark-border space-y-3">
+          <div class="w-10 h-10 rounded-lg bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold">
+            01
+          </div>
+          <h4 class="text-base font-bold text-white">Qdrant Vector DB</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            논문 본문, 초록, 수학 수식을 임베딩(`text-embedding-3-large` / `bge-m3`)하여 고밀도 벡터 검색을 수행합니다.
+          </p>
+          <div class="text-[11px] text-blue-400 font-mono">컬렉션: research_chunks_v1</div>
+        </div>
+
+        <div class="bg-slate-900/80 p-5 rounded-xl border border-dark-border space-y-3">
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold">
+            02
+          </div>
+          <h4 class="text-base font-bold text-white">SQLite / 관계형 DB</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            저널 순위, 인용 수, 기준 성능 지표, 하이퍼파라미터 등 구조화된 메타데이터를 저장합니다.
+          </p>
+          <div class="text-[11px] text-emerald-400 font-mono">테이블: metadata, benchmarks</div>
+        </div>
+
+        <div class="bg-slate-900/80 p-5 rounded-xl border border-dark-border space-y-3">
+          <div class="w-10 h-10 rounded-lg bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold">
+            03
+          </div>
+          <h4 class="text-base font-bold text-white">Knowledge Graph</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Neo4j/NetworkX 기반 도메인 관계 모델링 [Paper_A -> CITES -> Paper_B] 및 [Model_X -> IMPROVES -> Model_Y].
+          </p>
+          <div class="text-[11px] text-purple-400 font-mono">노드: 450+개 | 엣지: 1200+개</div>
+        </div>
+
+        <div class="bg-slate-900/80 p-5 rounded-xl border border-dark-border space-y-3">
+          <div class="w-10 h-10 rounded-lg bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 font-bold">
+            04
+          </div>
+          <h4 class="text-base font-bold text-white">1:1 증거 앵커링</h4>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            모든 주장, 지표, 한계점을 원문 PDF의 특정 단락 및 줄 번호와 1:1로 직접 연결하는 매핑 테이블입니다.
+          </p>
+          <div class="text-[11px] text-rose-400 font-mono">앵커: 환각(Hallucination) 0%</div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="gap-scoring" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      
+      <div class="lg:col-span-6 bg-dark-card border border-dark-border rounded-2xl p-6">
+        <div class="space-y-2 mb-4">
+          <h3 class="text-xl font-bold text-white flex items-center gap-2">
+            <span>🎯</span> 6차원 연구 제안서 랭킹 매트릭스
+          </h3>
+          <p class="text-xs text-slate-400">
+            생성된 후보 아이디어를 다각도로 평가하여 최적의 IEEE Transactions 목표 제안서를 선정하는 다요소 스코어링 수식입니다.
+          </p>
+        </div>
+
+        <div class="chart-container">
+          <canvas id="radarGapChart"></canvas>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 space-y-4">
+        <div class="bg-dark-card border border-dark-border rounded-2xl p-6 space-y-4">
+          <div class="flex items-center justify-between border-b border-dark-border pb-3">
+            <div>
+              <span class="text-xs text-brand-500 font-bold tracking-wider uppercase">최고 순위 선정 제안서</span>
+              <h4 class="text-lg font-bold text-white mt-0.5">GAP-01: 실시간 엣지 환경을 위한 저복잡도 트랜스포머</h4>
+            </div>
+            <div class="text-right">
+              <span class="text-2xl font-extrabold text-brand-400">8.91</span>
+              <span class="text-[10px] text-slate-400 block">/ 10 종합 점수</span>
+            </div>
+          </div>
+
+          <p class="text-xs text-slate-300 leading-relaxed">
+            기존 SOTA 모델은 O(N^2)의 연산 복잡도를 가져 NVIDIA Jetson 등 100Hz 실시간 엣지 처리에 한계가 있습니다. GAP-01은 고주파 산업용 IoT 시계열 데이터에 특화된 선형 복잡도 커널 근사 기법을 제시합니다.
+          </p>
+
+          <div class="space-y-2.5 text-xs">
+            <div>
+              <div class="flex justify-between text-slate-300 mb-1">
+                <span>1. 독창성 (방법론적 블라인드스팟)</span>
+                <span class="font-bold text-brand-400">9.2 / 10</span>
+              </div>
+              <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-brand-500 h-full rounded-full" style="width: 92%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-slate-300 mb-1">
+                <span>2. 기술적 실현 가능성</span>
+                <span class="font-bold text-indigo-400">8.8 / 10</span>
+              </div>
+              <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-accent-indigo h-full rounded-full" style="width: 88%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-slate-300 mb-1">
+                <span>3. 목표 저널 임팩트 팩터 부합성</span>
+                <span class="font-bold text-amber-400">9.5 / 10</span>
+              </div>
+              <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-accent-amber h-full rounded-full" style="width: 95%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between text-slate-300 mb-1">
+                <span>4. 데이터 제약 조건 적합성</span>
+                <span class="font-bold text-emerald-400">9.0 / 10</span>
+              </div>
+              <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-accent-emerald h-full rounded-full" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="deliverables" class="space-y-6">
+      <div class="space-y-2">
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2">
+          <span>📦</span> 시스템 최종 산출물 & 실행 아티팩트
+        </h3>
+        <p class="text-slate-400 text-sm">
+          즉각적인 연구 수행 및 저널 제출이 가능하도록 구성된 3대 핵심 산출물입니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-dark-card border border-dark-border rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-500/30 flex items-center justify-center text-brand-400 text-xl font-bold">
+              📄
+            </div>
+            <h4 class="text-lg font-bold text-white">100편 통합 연구 공백 매트릭스 & 제안서</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              목표 IEEE Transactions 가이드라인에 맞춘 문제 정의, 방법론, 실험 설계, 정량적 벤치마크 표를 포함한 통합 연구 제안서입니다.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-dark-border flex items-center justify-between text-xs text-brand-400">
+            <span>상태: 검토 준비 완료</span>
+            <span>PDF / LaTeX</span>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-xl bg-accent-indigo/10 border border-accent-indigo/30 flex items-center justify-center text-accent-indigo text-xl font-bold">
+              ⚡
+            </div>
+            <h4 class="text-lg font-bold text-white">실행 가능한 PyTorch 모델 구현 코드</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              사용자 데이터 스키마에 즉시 적용 가능한 모듈형 PyTorch 딥러닝 코드베이스(model.py, dataset.py, train.py)와 가상 데이터 로더입니다.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-dark-border flex items-center justify-between text-xs text-accent-indigo">
+            <span>PyTorch 2.x 지원</span>
+            <span>모듈형 스크립트</span>
+          </div>
+        </div>
+
+        <div class="bg-dark-card border border-dark-border rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="w-12 h-12 rounded-xl bg-accent-purple/10 border border-accent-purple/30 flex items-center justify-center text-accent-purple text-xl font-bold">
+              🎓
+            </div>
+            <h4 class="text-lg font-bold text-white">개인 맞춤형 교육 패키지</h4>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              개념적 비유, 단계별 알고리즘 해설, 자가진단 퀴즈, 연구 변형 제안을 포함한 8단계 맞춤형 교육 해설서입니다.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-dark-border flex items-center justify-between text-xs text-accent-purple">
+            <span>8단계 분류체계</span>
+            <span>대화형 튜터</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-dark-border bg-slate-900 mt-16 py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center space-y-2">
+      <p class="text-xs text-slate-400">
+        자율형 AI 연구 파이프라인 아키텍처 명세서 • 목표 저널 게재를 위한 디자인
+      </p>
+      <p class="text-[11px] text-slate-400">
+        비동기 수집, 4계층 RAG, 다중 에이전트 오케스트레이션 및 6차원 아이디어 랭킹 엔진 구축
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function formatLabels(labels) {
+      return labels.map(label => {
+        if (typeof label === 'string' && label.length > 16) {
+          const words = label.split(' ');
+          const lines = [];
+          let currentLine = '';
+
+          words.forEach(word => {
+            if ((currentLine + word).length > 16) {
+              if (currentLine.trim()) lines.push(currentLine.trim());
+              currentLine = word + ' ';
+            } else {
+              currentLine += word + ' ';
+            }
+          });
+          if (currentLine.trim()) lines.push(currentLine.trim());
+          return lines;
+        }
+        return label;
+      });
+    }
+
+    const customTooltipConfig = {
+      callbacks: {
+        title: function(tooltipItems) {
+          const item = tooltipItems[0];
+          let label = item.chart.data.labels[item.dataIndex];
+          if (Array.isArray(label)) {
+            return label.join(' ');
+          } else {
+            return label;
+          }
+        }
+      }
+    };
+
+    const rawHarvestLabels = ['주제 검색 트랙', '데이터 벤치마크 트랙', 'SOTA 모델 트랙', '목표 저널 트랙'];
+    const ctxHarvest = document.getElementById('harvestingChart').getContext('2d');
+    new Chart(ctxHarvest, {
+      type: 'bar',
+      data: {
+        labels: formatLabels(rawHarvestLabels),
+        datasets: [
+          {
+            label: 'arXiv / OpenAlex',
+            data: [35, 20, 28, 15],
+            backgroundColor: '#14b8a6',
+            borderRadius: 6
+          },
+          {
+            label: 'Semantic Scholar / IEEE',
+            data: [25, 30, 22, 32],
+            backgroundColor: '#4f46e5',
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            labels: { color: '#94a3b8', font: { size: 11 } },
+            position: 'top'
+          },
+          tooltip: customTooltipConfig
+        },
+        scales: {
+          x: {
+            stacked: true,
+            ticks: { color: '#94a3b8', font: { size: 10 } },
+            grid: { display: false }
+          },
+          y: {
+            stacked: true,
+            ticks: { color: '#94a3b8', font: { size: 10 } },
+            grid: { color: '#334155' }
+          }
+        }
+      }
+    });
+
+    const rawTierLabels = ['Tier 1 핵심 심층 분해', 'Tier 2 배경 요약'];
+    const ctxCost = document.getElementById('costTierChart').getContext('2d');
+    new Chart(ctxCost, {
+      type: 'doughnut',
+      data: {
+        labels: formatLabels(rawTierLabels),
+        datasets: [{
+          data: [30, 70],
+          backgroundColor: ['#4f46e5', '#14b8a6'],
+          borderWidth: 2,
+          borderColor: '#1e293b'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { color: '#94a3b8', font: { size: 11 } }
+          },
+          tooltip: customTooltipConfig
+        },
+        cutout: '65%'
+      }
+    });
+
+    const rawRadarLabels = [
+      '독창성 스코어',
+      '기술적 실현 가능성',
+      '목표 저널 파급력',
+      '데이터 적합성',
+      '복잡도 역산',
+      '기대 효과'
+    ];
+    const ctxRadar = document.getElementById('radarGapChart').getContext('2d');
+    new Chart(ctxRadar, {
+      type: 'radar',
+      data: {
+        labels: formatLabels(rawRadarLabels),
+        datasets: [
+          {
+            label: 'GAP-01 (선정된 목표 제안서)',
+            data: [9.2, 8.8, 9.5, 9.0, 7.5, 9.1],
+            backgroundColor: 'rgba(20, 184, 166, 0.25)',
+            borderColor: '#14b8a6',
+            pointBackgroundColor: '#14b8a6',
+            borderWidth: 2
+          },
+          {
+            label: '표준 베이스라인 아이디어',
+            data: [6.0, 9.0, 6.5, 7.0, 8.5, 6.2],
+            backgroundColor: 'rgba(148, 163, 184, 0.15)',
+            borderColor: '#64748b',
+            pointBackgroundColor: '#64748b',
+            borderWidth: 1.5
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            position: 'top',
+            labels: { color: '#94a3b8', font: { size: 11 } }
+          },
+          tooltip: customTooltipConfig
+        },
+        scales: {
+          r: {
+            angleLines: { color: '#334155' },
+            grid: { color: '#334155' },
+            pointLabels: { color: '#cbd5e1', font: { size: 10 } },
+            ticks: { backdropColor: 'transparent', color: '#64748b', stepSize: 2 }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

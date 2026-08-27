@@ -1,0 +1,37 @@
+{
+  "experiment_id": "exp_robust_ukf_hube_1787726413",
+  "plan_id": "plan_91ec1958cb",
+  "model_name": "Robust_UKF_Huber",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State (SO(3) Lie Algebra)",
+    "kinematic_gate_threshold": 0.4,
+    "covariance_inflation": "P_eff = P / zeta",
+    "rmse_pos_3d_m": 117.07,
+    "rmse_pos_horiz_m": 117.06,
+    "rmse_pos_vert_m": 1.41,
+    "rmse_vel_mps": 10.29,
+    "rmse_att_deg": 9.39,
+    "precision": 1.0,
+    "recall": 0.319,
+    "latency_p95_ms": 0.02,
+    "latency_p99_ms": 0.02,
+    "nees_consistency_pct": 34.5
+  },
+  "metrics": {
+    "train_loss": 13.7056,
+    "val_loss": 0.2341,
+    "rmse_meters": 117.07,
+    "f1_score": 0.484,
+    "latency_ms": 0.01,
+    "observability_rate_pct": 34.5
+  },
+  "runtime_sec": 0.05,
+  "gpu_info": "Intel / AMD x86_64 CPU (Vectorized Math Core)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_robust_ukf_hube_1787726413_weights.pt",
+  "git_commit": "main-e3f4a9b",
+  "started_at": "2026-08-26T06:40:13.335972Z",
+  "completed_at": "2026-08-26T06:40:13.335972Z"
+}

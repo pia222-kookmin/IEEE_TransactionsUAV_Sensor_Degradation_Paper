@@ -1,0 +1,34 @@
+{
+  "experiment_id": "exp_standard_covari_1787721348",
+  "plan_id": "plan_a030cca4e6",
+  "model_name": "Standard_Covariance_Intersection",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State (SO(3) Lie Algebra)",
+    "kinematic_gate_threshold": 0.4,
+    "covariance_inflation": "P_eff = P / zeta",
+    "rmse_horizontal_m": 334.89,
+    "rmse_vertical_m": 13.84,
+    "precision": 0.0,
+    "recall": 0.0,
+    "latency_p95_ms": 0.04,
+    "latency_p99_ms": 0.06,
+    "nees_consistency_pct": 0.3
+  },
+  "metrics": {
+    "train_loss": 112.3442,
+    "val_loss": 0.6704,
+    "rmse_meters": 335.18,
+    "f1_score": 0.0,
+    "latency_ms": 0.02,
+    "observability_rate_pct": 0.3
+  },
+  "runtime_sec": 0.11,
+  "gpu_info": "Intel / AMD x86_64 CPU (Vectorized Math Core)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_standard_covari_1787721348_weights.pt",
+  "git_commit": "main-e3f4a9b",
+  "started_at": "2026-08-26T05:15:48.414352Z",
+  "completed_at": "2026-08-26T05:15:48.414352Z"
+}

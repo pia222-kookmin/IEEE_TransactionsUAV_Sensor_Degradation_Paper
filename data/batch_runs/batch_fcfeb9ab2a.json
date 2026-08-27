@@ -1,0 +1,69 @@
+{
+  "run_id": "batch_fcfeb9ab2a",
+  "created_at": "2026-08-26T08:03:04.882254+00:00",
+  "updated_at": "2026-08-26T08:05:08.212112+00:00",
+  "status": "completed",
+  "config": {
+    "topic_description": "AI drone motor fault prediction and RUL estimation",
+    "data_characteristics": "High frequency vibration and temperature telemetry",
+    "target_count": 3,
+    "tier1_ratio": 0.34,
+    "max_concurrency": 2,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_arxiv_2608.24880v1",
+      "title": "Coherent Direct D-MIMO Localization",
+      "pdf_url": "https://arxiv.org/pdf/2608.24880v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24880v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 81.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24880v1",
+        "title": "Coherent Direct D-MIMO Localization",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Coherent Direct D-MIMO Localization."
+      }
+    },
+    {
+      "paper_id": "pap_01a03b89df03_862b54fb5f54",
+      "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_01a03b89df03_862b54fb5f54.pdf",
+      "tier": "tier_2_background",
+      "download_status": "failed",
+      "parse_status": "failed",
+      "index_status": "failed",
+      "overall_score": 78.0,
+      "error_message": "PDF file missing",
+      "structured_data": null
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24855v1",
+      "title": "LeFlow: Generative Latent Flow Planning for World Models",
+      "pdf_url": "https://arxiv.org/pdf/2608.24855v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24855v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24855v1",
+        "title": "LeFlow: Generative Latent Flow Planning for World Models",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to LeFlow: Generative Latent Flow Planning for World Models.",
+        "sections_extracted": 3
+      }
+    }
+  ],
+  "total_downloaded": 2,
+  "total_parsed": 2,
+  "total_indexed": 2
+}

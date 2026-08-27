@@ -1,0 +1,297 @@
+# ============================================================
+# 배터리 SOH 추정 및 중고 배터리 리패키징/소팅 연구 타겟 검색 쿼리 & 저널 설정
+# ============================================================
+
+categories:
+  # ----------------------------------------------------------
+  # 1. 전압 기반 SOH 추정 모델
+  # ----------------------------------------------------------
+  voltage_soh:
+    display_name: "전압 프로파일 기반 SOH 추정"
+    target_count: 15
+    description: "충방전 전압 시계열 곡선 및 단자 전압 응답 기반 SOH 추정 모델"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Industrial Informatics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Transportation Electrification"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Power Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Vehicular Technology"
+        publisher: "ieee"
+        priority: 2
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "eTransportation"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Energy Storage"
+        publisher: "sciencedirect"
+        priority: 2
+
+    search_queries:
+      - '"state of health" AND "voltage curve" AND "lithium-ion battery"'
+      - '"SOH estimation" AND "terminal voltage" AND "lithium-ion"'
+      - '"state of health" AND "voltage profile" AND "capacity estimation"'
+      - '"SOH prediction" AND "charging voltage" AND "battery"'
+      - '"voltage response" AND "SOH estimation" AND "lithium-ion"'
+      - '"voltage relaxation" AND "state of health" AND "battery"'
+
+  # ----------------------------------------------------------
+  # 2. 중고(2차 사용) 배터리 소팅 & 셀 그룹핑
+  # ----------------------------------------------------------
+  second_life_sorting:
+    display_name: "중고 배터리 선별·소팅 및 셀 그룹핑"
+    target_count: 15
+    description: "퇴역/중고 배터리 재사용을 위한 SOH 기반 셀 선별, 분류, 클러스터링 및 셀 매칭"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Industrial Informatics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Transportation Electrification"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Energy"
+        publisher: "sciencedirect"
+        priority: 2
+      - name: "Journal of Energy Storage"
+        publisher: "sciencedirect"
+        priority: 2
+
+    search_queries:
+      - '"second-life battery" AND "sorting" AND "state of health"'
+      - '"second-life" AND "battery screening" AND "SOH"'
+      - '"retired battery" AND "grouping" AND "clustering"'
+      - '"battery sorting" AND "repackaging" AND "inconsistency"'
+      - '"second-life battery" AND "cell matching" AND "SOH"'
+      - '"second-use battery" AND "fast sorting" AND "voltage"'
+
+  # ----------------------------------------------------------
+  # 3. 부분 충전 전압 구간 고속 스크리닝
+  # ----------------------------------------------------------
+  partial_voltage_screening:
+    display_name: "부분 충전 전압 기반 고속 스크리닝"
+    target_count: 12
+    description: "부분 충전 전압 구간(Partial Charging Segments)을 활용한 배터리 고속 SOH 진단"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Power Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Instrumentation and Measurement"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "eTransportation"
+        publisher: "sciencedirect"
+        priority: 1
+
+    search_queries:
+      - '"partial charging" AND "state of health" AND "battery"'
+      - '"partial voltage" AND "SOH estimation" AND "lithium-ion"'
+      - '"partial charging segment" AND "capacity estimation"'
+      - '"fast screening" AND "battery SOH" AND "voltage"'
+      - '"short charging data" AND "SOH prediction"'
+      - '"partial charging curve" AND "health indicator"'
+
+  # ----------------------------------------------------------
+  # 4. 증분용량(ICA) 및 차동전압(DVA) 분석
+  # ----------------------------------------------------------
+  ica_dva_analysis:
+    display_name: "ICA/DVA 미분 특성 및 건강 지표 추출"
+    target_count: 12
+    description: "증분용량분석(ICA, dQ/dV) 및 차동전압분석(DVA, dV/dQ) 기반 건전성 지표(HI) 추출"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Informatics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Transportation Electrification"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Energy"
+        publisher: "sciencedirect"
+        priority: 2
+      - name: "Journal of Energy Storage"
+        publisher: "sciencedirect"
+        priority: 2
+
+    search_queries:
+      - '"incremental capacity analysis" AND "state of health" AND "voltage"'
+      - '"differential voltage analysis" AND "SOH estimation"'
+      - '"ICA" AND "DVA" AND "battery aging" AND "feature extraction"'
+      - '"incremental capacity curve" AND "health indicator" AND "SOH"'
+      - '"peak feature" AND "incremental capacity" AND "battery SOH"'
+
+  # ----------------------------------------------------------
+  # 5. 딥러닝 & 트랜스포머 시계열 모델
+  # ----------------------------------------------------------
+  deep_learning_transformer:
+    display_name: "딥러닝·트랜스포머 전압 시계열 모델"
+    target_count: 15
+    description: "Transformer, CNN, LSTM, TCN 등 딥러닝 기반 전압 시계열 SOH 고정밀 예측"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Industrial Informatics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Transportation Electrification"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Neural Networks and Learning Systems"
+        publisher: "ieee"
+        priority: 2
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "eTransportation"
+        publisher: "sciencedirect"
+        priority: 1
+
+    search_queries:
+      - '"Transformer" AND "state of health" AND "lithium-ion battery"'
+      - '"deep learning" AND "SOH estimation" AND "charging voltage"'
+      - '"attention mechanism" AND "battery state of health" AND "voltage"'
+      - '"temporal convolutional network" AND "battery SOH"'
+      - '"LSTM" AND "voltage profile" AND "SOH prediction"'
+      - '"convolutional neural network" AND "battery capacity estimation" AND "voltage"'
+
+  # ----------------------------------------------------------
+  # 6. 물리 정보 기반 신경망(PINN) & 등가회로(ECM) 융합
+  # ----------------------------------------------------------
+  physics_informed_hybrid:
+    display_name: "물리 융합(PINN/ECM) 하이브리드 모델"
+    target_count: 10
+    description: "물리 정보 신경망(PINN), 등가회로모델(ECM) 및 전기화학 연계 하이브리드 SOH 모델"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Power Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "eTransportation"
+        publisher: "sciencedirect"
+        priority: 1
+
+    search_queries:
+      - '"physics-informed" AND "state of health" AND "battery"'
+      - '"PINN" AND "battery SOH" AND "voltage"'
+      - '"equivalent circuit model" AND "deep learning" AND "SOH estimation"'
+      - '"electrochemical model" AND "machine learning" AND "state of health"'
+      - '"hybrid model" AND "voltage response" AND "battery SOH"'
+
+  # ----------------------------------------------------------
+  # 7. 팩 불일치성(Inconsistency) 완화 및 리패키징 최적화
+  # ----------------------------------------------------------
+  pack_inconsistency_mitigation:
+    display_name: "팩 불일치성 완화 및 리패키징 최적화"
+    target_count: 10
+    description: "배터리 팩 내부 셀 간 편차(Inconsistency) 분석 및 리패키징 후 수명/용량 최적화"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Transportation Electrification"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Vehicular Technology"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Energy Storage"
+        publisher: "sciencedirect"
+        priority: 2
+
+    search_queries:
+      - '"battery pack" AND "inconsistency" AND "second-life"'
+      - '"cell-to-cell variation" AND "battery pack" AND "repackaging"'
+      - '"pack performance" AND "cell sorting" AND "state of health"'
+      - '"battery module" AND "screening" AND "inconsistency mitigation"'
+      - '"re-grouping" AND "battery pack" AND "aging inconsistency"'
+
+  # ----------------------------------------------------------
+  # 8. 전이 학습 및 도메인 적응
+  # ----------------------------------------------------------
+  transfer_learning_adaptation:
+    display_name: "전이 학습 및 도메인 적응"
+    target_count: 10
+    description: "서로 다른 배터리 화학종, 충방전 프로파일, 사용 온도 간 SOH 추정 전이 학습"
+    
+    journals:
+      - name: "IEEE Transactions on Industrial Informatics"
+        publisher: "ieee"
+        priority: 1
+      - name: "IEEE Transactions on Industrial Electronics"
+        publisher: "ieee"
+        priority: 1
+      - name: "Applied Energy"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "Journal of Power Sources"
+        publisher: "sciencedirect"
+        priority: 1
+      - name: "eTransportation"
+        publisher: "sciencedirect"
+        priority: 1
+
+    search_queries:
+      - '"transfer learning" AND "state of health" AND "battery"'
+      - '"domain adaptation" AND "SOH estimation" AND "lithium-ion"'
+      - '"cross-cell" AND "SOH prediction" AND "voltage"'
+      - '"cross-condition" AND "battery health estimation" AND "transfer learning"'
+      - '"meta-learning" AND "battery SOH" AND "voltage"'

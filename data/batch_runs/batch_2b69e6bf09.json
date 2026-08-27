@@ -1,0 +1,18 @@
+{
+  "run_id": "batch_2b69e6bf09",
+  "created_at": "2026-08-25T02:30:23.008776+00:00",
+  "updated_at": "2026-08-25T02:30:23.010061+00:00",
+  "status": "harvesting",
+  "config": {
+    "topic_description": "--topic",
+    "data_characteristics": "sensor degradation",
+    "target_count": 5,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [],
+  "total_downloaded": 0,
+  "total_parsed": 0,
+  "total_indexed": 0
+}

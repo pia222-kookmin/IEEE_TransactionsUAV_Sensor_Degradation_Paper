@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-research-harness"
+version = "0.1.0"
+description = "AI Research Agent Harness & Ontology System for reproducible and evidence-first AI research"
+readme = "docs/PHASE_0_SYSTEM_ARCHITECTURE.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "AI Research Harness Team" }
+]
+dependencies = [
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.0.0",
+    "sqlalchemy>=2.0.0",
+    "pyyaml>=6.0.0",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.0.0",
+    "aiohttp>=3.9.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.scripts]
+research-harness = "apps.cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["packages*", "apps*", "configs*"]

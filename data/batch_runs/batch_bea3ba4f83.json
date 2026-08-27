@@ -1,0 +1,1684 @@
+{
+  "run_id": "batch_bea3ba4f83",
+  "created_at": "2026-08-25T03:05:16.306731+00:00",
+  "updated_at": "2026-08-25T03:14:44.310476+00:00",
+  "status": "completed",
+  "config": {
+    "topic_description": "sensor degradation, UAV navigation, multimodal sensor fusion",
+    "data_characteristics": "Fixed-wing UAV multimodal flight telemetry dataset: IMU, Vehicle Attitude, Airspeed, Actuator Outputs, Battery Status, Position and Velocity Ground Truth, GNSS information",
+    "target_count": 100,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f",
+      "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 90.7,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f",
+        "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy."
+      }
+    },
+    {
+      "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+      "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 89.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+        "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e",
+      "title": "Observability Analysis of a Switching Extended Kalman Filter for Small UAV Navigation",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 89.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e",
+        "title": "Observability Analysis of a Switching Extended Kalman Filter for Small UAV Navigation",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Observability Analysis of a Switching Extended Kalman Filter for Small UAV Navigation."
+      }
+    },
+    {
+      "paper_id": "pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e",
+      "title": "Multi-UAV-Assisted Cooperative Localization of Underground Sensor Nodes Using Multiobjective Reinforcement Learning",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 89.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e",
+        "title": "Multi-UAV-Assisted Cooperative Localization of Underground Sensor Nodes Using Multiobjective Reinforcement Learning",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Multi-UAV-Assisted Cooperative Localization of Underground Sensor Nodes Using Multiobjective Reinforcement Learning."
+      }
+    },
+    {
+      "paper_id": "pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d",
+      "title": "EKF-based multi-sensor fusion for UAV navigation: a comparative simulation study using GPS, IMU, and radar",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d",
+        "title": "EKF-based multi-sensor fusion for UAV navigation: a comparative simulation study using GPS, IMU, and radar",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for EKF-based multi-sensor fusion for UAV navigation: a comparative simulation study using GPS, IMU, and radar."
+      }
+    },
+    {
+      "paper_id": "pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f",
+      "title": "Multimodal Sensor Fusion-Assisted EKF and Machine Learning for UAV Positioning",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f",
+        "title": "Multimodal Sensor Fusion-Assisted EKF and Machine Learning for UAV Positioning",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Multimodal Sensor Fusion-Assisted EKF and Machine Learning for UAV Positioning."
+      }
+    },
+    {
+      "paper_id": "pap_s2_96953f666995d9486f378402670a5c3952241e12",
+      "title": "LSAF-LSTM-Based Self-Adaptive Multi-Sensor Fusion for Robust UAV State Estimation in Challenging Environments",
+      "pdf_url": "https://www.mdpi.com/2075-1702/13/2/130/pdf?version=1739088525",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_96953f666995d9486f378402670a5c3952241e12.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_96953f666995d9486f378402670a5c3952241e12",
+        "title": "LSAF-LSTM-Based Self-Adaptive Multi-Sensor Fusion for Robust UAV State Estimation in Challenging Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for LSAF-LSTM-Based Self-Adaptive Multi-Sensor Fusion for Robust UAV State Estimation in Challenging Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+      "title": "Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+        "title": "Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23503v1",
+      "title": "Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search",
+      "pdf_url": "https://arxiv.org/pdf/2608.23503v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23503v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 85.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23503v1",
+        "title": "Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search."
+      }
+    },
+    {
+      "paper_id": "pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89",
+      "title": "Resilient Multi-Sensor UAV Navigation with a Hybrid Federated Fusion Architecture",
+      "pdf_url": "https://www.mdpi.com/1424-8220/24/3/981/pdf?version=1706866934",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 85.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89",
+        "title": "Resilient Multi-Sensor UAV Navigation with a Hybrid Federated Fusion Architecture",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Resilient Multi-Sensor UAV Navigation with a Hybrid Federated Fusion Architecture."
+      }
+    },
+    {
+      "paper_id": "pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8",
+      "title": "Stargate: Multimodal Sensor Fusion for Autonomous Navigation on Miniaturized UAVs",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 85.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8",
+        "title": "Stargate: Multimodal Sensor Fusion for Autonomous Navigation on Miniaturized UAVs",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Stargate: Multimodal Sensor Fusion for Autonomous Navigation on Miniaturized UAVs."
+      }
+    },
+    {
+      "paper_id": "pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad",
+      "title": "Toward Embodied Intelligence: An Autonomous Exploration System for Multimodal UAV",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 85.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad",
+        "title": "Toward Embodied Intelligence: An Autonomous Exploration System for Multimodal UAV",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Toward Embodied Intelligence: An Autonomous Exploration System for Multimodal UAV."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23414v1",
+      "title": "Graph-Native Attention Acceleration for Attack Detection in Cyber-Physical Systems",
+      "pdf_url": "https://arxiv.org/pdf/2608.23414v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23414v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23414v1",
+        "title": "Graph-Native Attention Acceleration for Attack Detection in Cyber-Physical Systems",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Graph-Native Attention Acceleration for Attack Detection in Cyber-Physical Systems."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23396v1",
+      "title": "A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation",
+      "pdf_url": "https://arxiv.org/pdf/2608.23396v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23396v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23396v1",
+        "title": "A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation."
+      }
+    },
+    {
+      "paper_id": "pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066",
+      "title": "DRL-Based UAV Autonomous Navigation and Obstacle Avoidance with LiDAR and Depth Camera Fusion",
+      "pdf_url": "https://www.mdpi.com/2226-4310/12/9/848/pdf?version=1758520988",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066",
+        "title": "DRL-Based UAV Autonomous Navigation and Obstacle Avoidance with LiDAR and Depth Camera Fusion",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for DRL-Based UAV Autonomous Navigation and Obstacle Avoidance with LiDAR and Depth Camera Fusion."
+      }
+    },
+    {
+      "paper_id": "pap_s2_9355355f0f7196198f425d42a6b742460afc6251",
+      "title": "Marine-Inspired Multimodal Sensor Fusion and Neuromorphic Processing for Autonomous Navigation in Unstructured Subaquatic Environments",
+      "pdf_url": "https://www.mdpi.com/1424-8220/25/21/6627/pdf?version=1761663089",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_9355355f0f7196198f425d42a6b742460afc6251.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_9355355f0f7196198f425d42a6b742460afc6251",
+        "title": "Marine-Inspired Multimodal Sensor Fusion and Neuromorphic Processing for Autonomous Navigation in Unstructured Subaquatic Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Marine-Inspired Multimodal Sensor Fusion and Neuromorphic Processing for Autonomous Navigation in Unstructured Subaquatic Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465",
+      "title": "Evidential adaptive multimodal fusion for road scenes analysis in case of sensor failures and adverse weather conditions. (Fusion multimodale évidentielle adaptative pour la navigation du véhicule intelligent en cas de pannes de capteurs et de conditions météorologiques dégradées)",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465",
+        "title": "Evidential adaptive multimodal fusion for road scenes analysis in case of sensor failures and adverse weather conditions. (Fusion multimodale évidentielle adaptative pour la navigation du véhicule intelligent en cas de pannes de capteurs et de conditions météorologiques dégradées)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Evidential adaptive multimodal fusion for road scenes analysis in case of sensor failures and adverse weather conditions. (Fusion multimodale évidentielle adaptative pour la navigation du véhicule intelligent en cas de pannes de capteurs et de conditions météorologiques dégradées)."
+      }
+    },
+    {
+      "paper_id": "pap_s2_374f266460b00b975433c068591487f076e5ba51",
+      "title": "Adaptive UAV Navigation Fusion with Scene Matching and Mixed Credibility UKF",
+      "pdf_url": "https://doi.org/10.1142/s2737480726400091",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_374f266460b00b975433c068591487f076e5ba51.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 83.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_374f266460b00b975433c068591487f076e5ba51",
+        "title": "Adaptive UAV Navigation Fusion with Scene Matching and Mixed Credibility UKF",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Adaptive UAV Navigation Fusion with Scene Matching and Mixed Credibility UKF."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23531v1",
+      "title": "Predicting Multiple Clinical Outcomes Related to Functional Recovery and Social Isolation Among Older Adults After Lower-Limb Fracture or Hip Replacement",
+      "pdf_url": "https://arxiv.org/pdf/2608.23531v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23531v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23531v1",
+        "title": "Predicting Multiple Clinical Outcomes Related to Functional Recovery and Social Isolation Among Older Adults After Lower-Limb Fracture or Hip Replacement",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Predicting Multiple Clinical Outcomes Related to Functional Recovery and Social Isolation Among Older Adults After Lower-Limb Fracture or Hip Replacement."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23361v1",
+      "title": "Multisensor Measurement of Train Driver Mental Fatigue: From Simulation to Reality",
+      "pdf_url": "https://arxiv.org/pdf/2608.23361v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23361v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23361v1",
+        "title": "Multisensor Measurement of Train Driver Mental Fatigue: From Simulation to Reality",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Multisensor Measurement of Train Driver Mental Fatigue: From Simulation to Reality."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23343v1",
+      "title": "Controllable blind deblurring with diffusion models",
+      "pdf_url": "https://arxiv.org/pdf/2608.23343v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23343v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23343v1",
+        "title": "Controllable blind deblurring with diffusion models",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Controllable blind deblurring with diffusion models."
+      }
+    },
+    {
+      "paper_id": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+      "title": "A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+        "title": "A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8",
+      "title": "Review of Navigation Methods for UAV-Based Parcel Delivery",
+      "pdf_url": "https://nrc-publications.canada.ca/eng/view/accepted/?id=0df92bfe-cdff-4396-af67-b4eb226210bb",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8",
+        "title": "Review of Navigation Methods for UAV-Based Parcel Delivery",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Review of Navigation Methods for UAV-Based Parcel Delivery."
+      }
+    },
+    {
+      "paper_id": "pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd",
+      "title": "Intelligent Image Processing System for UAV Navigation",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.0,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd",
+        "title": "Intelligent Image Processing System for UAV Navigation",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Intelligent Image Processing System for UAV Navigation."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23452v1",
+      "title": "Reward-Free Continual Adaptation for Resilient Space Robots",
+      "pdf_url": "https://arxiv.org/pdf/2608.23452v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23452v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 81.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23452v1",
+        "title": "Reward-Free Continual Adaptation for Resilient Space Robots",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Reward-Free Continual Adaptation for Resilient Space Robots."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23433v1",
+      "title": "Quantum-enhanced sensing in a driven-dissipative system via chiral waveguide",
+      "pdf_url": "https://arxiv.org/pdf/2608.23433v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23433v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 81.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23433v1",
+        "title": "Quantum-enhanced sensing in a driven-dissipative system via chiral waveguide",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Quantum-enhanced sensing in a driven-dissipative system via chiral waveguide."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23354v1",
+      "title": "OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation",
+      "pdf_url": "https://arxiv.org/pdf/2608.23354v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23354v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23354v1",
+        "title": "OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23437v1",
+      "title": "AT-ADD: A Benchmark and Challenge for Robust and All-Type Audio Deepfake Detection",
+      "pdf_url": "https://arxiv.org/pdf/2608.23437v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23437v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.4,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23437v1",
+        "title": "AT-ADD: A Benchmark and Challenge for Robust and All-Type Audio Deepfake Detection",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to AT-ADD: A Benchmark and Challenge for Robust and All-Type Audio Deepfake Detection.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23478v1",
+      "title": "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models",
+      "pdf_url": "https://arxiv.org/pdf/2608.23478v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23478v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23478v1",
+        "title": "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23473v1",
+      "title": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
+      "pdf_url": "https://arxiv.org/pdf/2608.23473v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23473v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23473v1",
+        "title": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23435v1",
+      "title": "Towards Comprehensive Basketball Understanding",
+      "pdf_url": "https://arxiv.org/pdf/2608.23435v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23435v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23435v1",
+        "title": "Towards Comprehensive Basketball Understanding",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Towards Comprehensive Basketball Understanding.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23554v1",
+      "title": "Provably adaptive sampling with uniform and remasking discrete diffusion models",
+      "pdf_url": "https://arxiv.org/pdf/2608.23554v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23554v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23554v1",
+        "title": "Provably adaptive sampling with uniform and remasking discrete diffusion models",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Provably adaptive sampling with uniform and remasking discrete diffusion models.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23547v1",
+      "title": "Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination",
+      "pdf_url": "https://arxiv.org/pdf/2608.23547v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23547v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23547v1",
+        "title": "Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23549v1",
+      "title": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
+      "pdf_url": "https://arxiv.org/pdf/2608.23549v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23549v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23549v1",
+        "title": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23551v1",
+      "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
+      "pdf_url": "https://arxiv.org/pdf/2608.23551v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23551v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 74.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23551v1",
+        "title": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23541v1",
+      "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+      "pdf_url": "https://arxiv.org/pdf/2608.23541v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23541v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 70.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23541v1",
+        "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23513v1",
+      "title": "Asymptotics for Model Selection in Probabilistic Principal Component Analysis",
+      "pdf_url": "https://arxiv.org/pdf/2608.23513v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23513v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 70.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23513v1",
+        "title": "Asymptotics for Model Selection in Probabilistic Principal Component Analysis",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Asymptotics for Model Selection in Probabilistic Principal Component Analysis.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23282v1",
+      "title": "From Natural Language Policies to Executable Obligations: A Verification Harness for Dependable In-Car LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2608.23282v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23282v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 70.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23282v1",
+        "title": "From Natural Language Policies to Executable Obligations: A Verification Harness for Dependable In-Car LLM Agents",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to From Natural Language Policies to Executable Obligations: A Verification Harness for Dependable In-Car LLM Agents.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23444v1",
+      "title": "Fair Dynamic Operating Envelopes using Distributed Multi-Period Optimal Power Flow and Jain Index for Active Distribution Networks",
+      "pdf_url": "https://arxiv.org/pdf/2608.23444v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23444v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 70.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23444v1",
+        "title": "Fair Dynamic Operating Envelopes using Distributed Multi-Period Optimal Power Flow and Jain Index for Active Distribution Networks",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Fair Dynamic Operating Envelopes using Distributed Multi-Period Optimal Power Flow and Jain Index for Active Distribution Networks.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23419v1",
+      "title": "Robustness of IR Models to Collection Growth",
+      "pdf_url": "https://arxiv.org/pdf/2608.23419v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23419v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23419v1",
+        "title": "Robustness of IR Models to Collection Growth",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Robustness of IR Models to Collection Growth.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23395v1",
+      "title": "Right-Sizing LLM-Agent Decomposition in VAT Determination: A Pilot Controlled Sweep",
+      "pdf_url": "https://arxiv.org/pdf/2608.23395v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23395v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23395v1",
+        "title": "Right-Sizing LLM-Agent Decomposition in VAT Determination: A Pilot Controlled Sweep",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Right-Sizing LLM-Agent Decomposition in VAT Determination: A Pilot Controlled Sweep.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23386v1",
+      "title": "Dual-Isotope Sympathetic Cooling in a Long Ion Chain",
+      "pdf_url": "https://arxiv.org/pdf/2608.23386v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23386v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23386v1",
+        "title": "Dual-Isotope Sympathetic Cooling in a Long Ion Chain",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Dual-Isotope Sympathetic Cooling in a Long Ion Chain.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23564v1",
+      "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+      "pdf_url": "https://arxiv.org/pdf/2608.23564v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23564v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23564v1",
+        "title": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23553v1",
+      "title": "Chimera: Efficient Multi-Vector Retrieval via GPU-CPU Co-Processing",
+      "pdf_url": "https://arxiv.org/pdf/2608.23553v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23553v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23553v1",
+        "title": "Chimera: Efficient Multi-Vector Retrieval via GPU-CPU Co-Processing",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Chimera: Efficient Multi-Vector Retrieval via GPU-CPU Co-Processing.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23534v1",
+      "title": "Strong Lensing Cosmology with Population-level Calibrated Neural Ratio Estimation",
+      "pdf_url": "https://arxiv.org/pdf/2608.23534v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23534v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23534v1",
+        "title": "Strong Lensing Cosmology with Population-level Calibrated Neural Ratio Estimation",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Strong Lensing Cosmology with Population-level Calibrated Neural Ratio Estimation.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23512v1",
+      "title": "Penalized likelihood estimation of probability density functions using compositional splines",
+      "pdf_url": "https://arxiv.org/pdf/2608.23512v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23512v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23512v1",
+        "title": "Penalized likelihood estimation of probability density functions using compositional splines",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Penalized likelihood estimation of probability density functions using compositional splines.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23477v1",
+      "title": "Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025",
+      "pdf_url": "https://arxiv.org/pdf/2608.23477v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23477v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23477v1",
+        "title": "Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23566v1",
+      "title": "How to Train a Critic Stably and Efficiently",
+      "pdf_url": "https://arxiv.org/pdf/2608.23566v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23566v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23566v1",
+        "title": "How to Train a Critic Stably and Efficiently",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to How to Train a Critic Stably and Efficiently.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23563v1",
+      "title": "EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings",
+      "pdf_url": "https://arxiv.org/pdf/2608.23563v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23563v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23563v1",
+        "title": "EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23552v1",
+      "title": "Prime Agent: A Self-Improving RLM Harness",
+      "pdf_url": "https://arxiv.org/pdf/2608.23552v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23552v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23552v1",
+        "title": "Prime Agent: A Self-Improving RLM Harness",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Prime Agent: A Self-Improving RLM Harness.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23463v1",
+      "title": "ProxyFormer: A Dual-Stream Proxy Architecture for Ultra-Long Context and High-Resolution Generation",
+      "pdf_url": "https://arxiv.org/pdf/2608.23463v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23463v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23463v1",
+        "title": "ProxyFormer: A Dual-Stream Proxy Architecture for Ultra-Long Context and High-Resolution Generation",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to ProxyFormer: A Dual-Stream Proxy Architecture for Ultra-Long Context and High-Resolution Generation.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23370v1",
+      "title": "Walking on the DARKSIDE",
+      "pdf_url": "https://arxiv.org/pdf/2608.23370v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23370v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23370v1",
+        "title": "Walking on the DARKSIDE",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Walking on the DARKSIDE.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23290v1",
+      "title": "Spotter: Efficient Urban Visual Localization via Geo-Referenced Facade Landmarks in GPS-Degraded Environments",
+      "pdf_url": "https://arxiv.org/pdf/2608.23290v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23290v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23290v1",
+        "title": "Spotter: Efficient Urban Visual Localization via Geo-Referenced Facade Landmarks in GPS-Degraded Environments",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Spotter: Efficient Urban Visual Localization via Geo-Referenced Facade Landmarks in GPS-Degraded Environments.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23278v1",
+      "title": "Roles of vortices and turbulent eddies in particle preferential concentration and deposition in the human respiratory tract",
+      "pdf_url": "https://arxiv.org/pdf/2608.23278v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23278v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23278v1",
+        "title": "Roles of vortices and turbulent eddies in particle preferential concentration and deposition in the human respiratory tract",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Roles of vortices and turbulent eddies in particle preferential concentration and deposition in the human respiratory tract.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23377v1",
+      "title": "Formalizing and Automating Fine-Grained Move Refactorings Across Methods",
+      "pdf_url": "https://arxiv.org/pdf/2608.23377v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23377v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23377v1",
+        "title": "Formalizing and Automating Fine-Grained Move Refactorings Across Methods",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Formalizing and Automating Fine-Grained Move Refactorings Across Methods.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23371v1",
+      "title": "Performance Evaluation of a High-Granularity LYSO-SiPM-Based Position-Sensitive Detector for a One-Shot Gamma-Scanning System with Sub-Millimeter Spatial Resolution",
+      "pdf_url": "https://arxiv.org/pdf/2608.23371v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23371v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.8,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23371v1",
+        "title": "Performance Evaluation of a High-Granularity LYSO-SiPM-Based Position-Sensitive Detector for a One-Shot Gamma-Scanning System with Sub-Millimeter Spatial Resolution",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Performance Evaluation of a High-Granularity LYSO-SiPM-Based Position-Sensitive Detector for a One-Shot Gamma-Scanning System with Sub-Millimeter Spatial Resolution.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23557v1",
+      "title": "Dissipation-induced Sachdev-Ye-Kitaev physics in many-body cavity quantum electrodynamics",
+      "pdf_url": "https://arxiv.org/pdf/2608.23557v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23557v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23557v1",
+        "title": "Dissipation-induced Sachdev-Ye-Kitaev physics in many-body cavity quantum electrodynamics",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Dissipation-induced Sachdev-Ye-Kitaev physics in many-body cavity quantum electrodynamics.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23532v1",
+      "title": "Diffractive optical element for super-Gaussian beam shaping on intersatellite optical communications",
+      "pdf_url": "https://arxiv.org/pdf/2608.23532v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23532v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23532v1",
+        "title": "Diffractive optical element for super-Gaussian beam shaping on intersatellite optical communications",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Diffractive optical element for super-Gaussian beam shaping on intersatellite optical communications.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23524v1",
+      "title": "The Measurement Revolution? Credible Measurement and Inference in the Age of AI",
+      "pdf_url": "https://arxiv.org/pdf/2608.23524v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23524v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23524v1",
+        "title": "The Measurement Revolution? Credible Measurement and Inference in the Age of AI",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The Measurement Revolution? Credible Measurement and Inference in the Age of AI.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23497v1",
+      "title": "Mitigating Reasoning-Induced Misalignment via Safety-Direction Penalty",
+      "pdf_url": "https://arxiv.org/pdf/2608.23497v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23497v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23497v1",
+        "title": "Mitigating Reasoning-Induced Misalignment via Safety-Direction Penalty",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Mitigating Reasoning-Induced Misalignment via Safety-Direction Penalty.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23383v1",
+      "title": "Long-Horizon Audio-Visual Generation for Persistent Stories and Interactive Worlds",
+      "pdf_url": "https://arxiv.org/pdf/2608.23383v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23383v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23383v1",
+        "title": "Long-Horizon Audio-Visual Generation for Persistent Stories and Interactive Worlds",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Long-Horizon Audio-Visual Generation for Persistent Stories and Interactive Worlds.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23565v1",
+      "title": "ReWorld: An Interactive World Model with Long-Horizon Memory",
+      "pdf_url": "https://arxiv.org/pdf/2608.23565v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23565v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23565v1",
+        "title": "ReWorld: An Interactive World Model with Long-Horizon Memory",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to ReWorld: An Interactive World Model with Long-Horizon Memory.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23556v1",
+      "title": "Quaternionic Hermitian Band Geometry in Four Dimensions: Realization on $S^4$ and Obstruction on $T^4$",
+      "pdf_url": "https://arxiv.org/pdf/2608.23556v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23556v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23556v1",
+        "title": "Quaternionic Hermitian Band Geometry in Four Dimensions: Realization on $S^4$ and Obstruction on $T^4$",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Quaternionic Hermitian Band Geometry in Four Dimensions: Realization on $S^4$ and Obstruction on $T^4$.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23544v1",
+      "title": "The number of sum-free subsets of lattice cubes",
+      "pdf_url": "https://arxiv.org/pdf/2608.23544v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23544v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23544v1",
+        "title": "The number of sum-free subsets of lattice cubes",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The number of sum-free subsets of lattice cubes.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23533v1",
+      "title": "Non-Abelian Spin Counting of Ordered Stochastic Trajectories: Reentrant Finite-Time Chern Numbers",
+      "pdf_url": "https://arxiv.org/pdf/2608.23533v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23533v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23533v1",
+        "title": "Non-Abelian Spin Counting of Ordered Stochastic Trajectories: Reentrant Finite-Time Chern Numbers",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Non-Abelian Spin Counting of Ordered Stochastic Trajectories: Reentrant Finite-Time Chern Numbers.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23528v1",
+      "title": "From arithmetic spectra to a quantum-corrected black hole geometry",
+      "pdf_url": "https://arxiv.org/pdf/2608.23528v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23528v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23528v1",
+        "title": "From arithmetic spectra to a quantum-corrected black hole geometry",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to From arithmetic spectra to a quantum-corrected black hole geometry.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23515v1",
+      "title": "Wall-crossing for equivariant DT4 invariants",
+      "pdf_url": "https://arxiv.org/pdf/2608.23515v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23515v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23515v1",
+        "title": "Wall-crossing for equivariant DT4 invariants",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Wall-crossing for equivariant DT4 invariants.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23506v1",
+      "title": "Riesz Energy Subset Selection in the Euclidean Plane is NP-Hard",
+      "pdf_url": "https://arxiv.org/pdf/2608.23506v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23506v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23506v1",
+        "title": "Riesz Energy Subset Selection in the Euclidean Plane is NP-Hard",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Riesz Energy Subset Selection in the Euclidean Plane is NP-Hard.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23500v1",
+      "title": "Quantitative Logarithmic Chowla Correlations Uniformly over Growing Shifts",
+      "pdf_url": "https://arxiv.org/pdf/2608.23500v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23500v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23500v1",
+        "title": "Quantitative Logarithmic Chowla Correlations Uniformly over Growing Shifts",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Quantitative Logarithmic Chowla Correlations Uniformly over Growing Shifts.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23472v1",
+      "title": "Evaluating the effects of policy interventions subject to early adoption: A case study of prescription drug monitoring programs and opioid dispensing",
+      "pdf_url": "https://arxiv.org/pdf/2608.23472v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23472v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23472v1",
+        "title": "Evaluating the effects of policy interventions subject to early adoption: A case study of prescription drug monitoring programs and opioid dispensing",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Evaluating the effects of policy interventions subject to early adoption: A case study of prescription drug monitoring programs and opioid dispensing.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23538v1",
+      "title": "Interpretable AI with Local Distillation",
+      "pdf_url": "https://arxiv.org/pdf/2608.23538v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23538v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23538v1",
+        "title": "Interpretable AI with Local Distillation",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Interpretable AI with Local Distillation.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23536v1",
+      "title": "Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition",
+      "pdf_url": "https://arxiv.org/pdf/2608.23536v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23536v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23536v1",
+        "title": "Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23527v1",
+      "title": "The ALMA EGO-10 Survey of Massive Protoclusters: Correlation of 1.3 mm Continuum Source Clustering with Evolutionary State",
+      "pdf_url": "https://arxiv.org/pdf/2608.23527v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23527v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23527v1",
+        "title": "The ALMA EGO-10 Survey of Massive Protoclusters: Correlation of 1.3 mm Continuum Source Clustering with Evolutionary State",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The ALMA EGO-10 Survey of Massive Protoclusters: Correlation of 1.3 mm Continuum Source Clustering with Evolutionary State.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23522v1",
+      "title": "Disentangling propagation effects from Fast Radio Burst spectra: An analysis on simulated data",
+      "pdf_url": "https://arxiv.org/pdf/2608.23522v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23522v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23522v1",
+        "title": "Disentangling propagation effects from Fast Radio Burst spectra: An analysis on simulated data",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Disentangling propagation effects from Fast Radio Burst spectra: An analysis on simulated data.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23502v1",
+      "title": "Linear Hashing is Not That Awesome",
+      "pdf_url": "https://arxiv.org/pdf/2608.23502v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23502v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23502v1",
+        "title": "Linear Hashing is Not That Awesome",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Linear Hashing is Not That Awesome.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23493v1",
+      "title": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2608.23493v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23493v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23493v1",
+        "title": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23480v1",
+      "title": "Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees",
+      "pdf_url": "https://arxiv.org/pdf/2608.23480v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23480v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23480v1",
+        "title": "Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23562v1",
+      "title": "Physics-Constrained Deep Learning Model for Contactless Blood Pressure Monitoring from Triaxial Bodyseismography",
+      "pdf_url": "https://arxiv.org/pdf/2608.23562v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23562v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23562v1",
+        "title": "Physics-Constrained Deep Learning Model for Contactless Blood Pressure Monitoring from Triaxial Bodyseismography",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Physics-Constrained Deep Learning Model for Contactless Blood Pressure Monitoring from Triaxial Bodyseismography.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23561v1",
+      "title": "Flux-induced Aharonov-Bohm Oscillation in the Tunneling Spectroscopy of Kitaev Spin Liquids",
+      "pdf_url": "https://arxiv.org/pdf/2608.23561v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23561v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23561v1",
+        "title": "Flux-induced Aharonov-Bohm Oscillation in the Tunneling Spectroscopy of Kitaev Spin Liquids",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Flux-induced Aharonov-Bohm Oscillation in the Tunneling Spectroscopy of Kitaev Spin Liquids.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23555v1",
+      "title": "Two-loop renormalisation and Higgs phenomenology in the five-dimensional MSSM",
+      "pdf_url": "https://arxiv.org/pdf/2608.23555v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23555v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23555v1",
+        "title": "Two-loop renormalisation and Higgs phenomenology in the five-dimensional MSSM",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Two-loop renormalisation and Higgs phenomenology in the five-dimensional MSSM.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23550v1",
+      "title": "When \"Do Not\" Is Not Deny: Security Rules in CLAUDE.md vs Built-In Controls",
+      "pdf_url": "https://arxiv.org/pdf/2608.23550v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23550v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23550v1",
+        "title": "When \"Do Not\" Is Not Deny: Security Rules in CLAUDE.md vs Built-In Controls",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to When \"Do Not\" Is Not Deny: Security Rules in CLAUDE.md vs Built-In Controls.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23548v1",
+      "title": "Preparing for the Early eVolution Explorer: The Impact of Flare Temperature on Ozone Column Depth in Earth-Like Atmospheres",
+      "pdf_url": "https://arxiv.org/pdf/2608.23548v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23548v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23548v1",
+        "title": "Preparing for the Early eVolution Explorer: The Impact of Flare Temperature on Ozone Column Depth in Earth-Like Atmospheres",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Preparing for the Early eVolution Explorer: The Impact of Flare Temperature on Ozone Column Depth in Earth-Like Atmospheres.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23545v1",
+      "title": "Eulerian walkers on $\\mathbb{Z}^2$ have range exponent $2/3$",
+      "pdf_url": "https://arxiv.org/pdf/2608.23545v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23545v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23545v1",
+        "title": "Eulerian walkers on $\\mathbb{Z}^2$ have range exponent $2/3$",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Eulerian walkers on $\\mathbb{Z}^2$ have range exponent $2/3$.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23543v1",
+      "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+      "pdf_url": "https://arxiv.org/pdf/2608.23543v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23543v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23543v1",
+        "title": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23446v1",
+      "title": "Characterizing Necessary Losers to Explain Tournaments Losers",
+      "pdf_url": "https://arxiv.org/pdf/2608.23446v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23446v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23446v1",
+        "title": "Characterizing Necessary Losers to Explain Tournaments Losers",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Characterizing Necessary Losers to Explain Tournaments Losers.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23368v1",
+      "title": "Giant Surface-driven Nonlinear Hall Effect in BiTeCl at Room Temperature",
+      "pdf_url": "https://arxiv.org/pdf/2608.23368v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23368v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23368v1",
+        "title": "Giant Surface-driven Nonlinear Hall Effect in BiTeCl at Room Temperature",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Giant Surface-driven Nonlinear Hall Effect in BiTeCl at Room Temperature.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23440v1",
+      "title": "Temporal Property-driven Design Space Exploration with Reinforcement Learning for Cyber-Physical Systems",
+      "pdf_url": "https://arxiv.org/pdf/2608.23440v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23440v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23440v1",
+        "title": "Temporal Property-driven Design Space Exploration with Reinforcement Learning for Cyber-Physical Systems",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Temporal Property-driven Design Space Exploration with Reinforcement Learning for Cyber-Physical Systems.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23422v1",
+      "title": "RIS-Assisted Radar-Communication Coexistence: Detection Analysis with Channel Uncertainties",
+      "pdf_url": "https://arxiv.org/pdf/2608.23422v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23422v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23422v1",
+        "title": "RIS-Assisted Radar-Communication Coexistence: Detection Analysis with Channel Uncertainties",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to RIS-Assisted Radar-Communication Coexistence: Detection Analysis with Channel Uncertainties.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23375v1",
+      "title": "Adversarial Entropy Inflation Against Gumbel-Based Inference Verification",
+      "pdf_url": "https://arxiv.org/pdf/2608.23375v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23375v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23375v1",
+        "title": "Adversarial Entropy Inflation Against Gumbel-Based Inference Verification",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Adversarial Entropy Inflation Against Gumbel-Based Inference Verification.",
+        "sections_extracted": 3
+      }
+    }
+  ],
+  "total_downloaded": 89,
+  "total_parsed": 89,
+  "total_indexed": 89
+}

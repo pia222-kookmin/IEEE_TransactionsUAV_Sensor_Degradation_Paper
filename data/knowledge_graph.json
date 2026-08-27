@@ -1,0 +1,1900 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "node_type": "paper",
+      "label": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Intelligent Multimod",
+      "id": "method_pap_s2_073"
+    },
+    {
+      "node_type": "dataset",
+      "label": "Fixed-wing UAV Multimodal Telemetry",
+      "id": "dataset_fixed_wing_uav_telemetry"
+    },
+    {
+      "node_type": "paper",
+      "label": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Quantum-Enhanced Mul",
+      "id": "method_pap_s2_51c"
+    },
+    {
+      "node_type": "paper",
+      "label": "Observability Analysis of a Switching Extended Kalman Filter for Small UAV Navigation",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Observability Analys",
+      "id": "method_pap_s2_b6f"
+    },
+    {
+      "node_type": "paper",
+      "label": "Multi-UAV-Assisted Cooperative Localization of Underground Sensor Nodes Using Multiobjective Reinforcement Learning",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Multi-UAV-Assisted C",
+      "id": "method_pap_s2_d77"
+    },
+    {
+      "node_type": "paper",
+      "label": "EKF-based multi-sensor fusion for UAV navigation: a comparative simulation study using GPS, IMU, and radar",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_EKF-based multi-sens",
+      "id": "method_pap_s2_ed6"
+    },
+    {
+      "node_type": "paper",
+      "label": "Multimodal Sensor Fusion-Assisted EKF and Machine Learning for UAV Positioning",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Multimodal Sensor Fu",
+      "id": "method_pap_s2_a78"
+    },
+    {
+      "node_type": "paper",
+      "label": "LSAF-LSTM-Based Self-Adaptive Multi-Sensor Fusion for Robust UAV State Estimation in Challenging Environments",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_96953f666995d9486f378402670a5c3952241e12"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_LSAF-LSTM-Based Self",
+      "id": "method_pap_s2_969"
+    },
+    {
+      "node_type": "paper",
+      "label": "Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Comprehensive Framew",
+      "id": "method_pap_s2_0c1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Action-Aligned Retrieval with Pairwise Multimodal Reranking for Text-Based Person Anomaly Search",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23503v1"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Adversarial Entropy ",
+      "id": "method_pap_arxiv_"
+    },
+    {
+      "node_type": "paper",
+      "label": "Resilient Multi-Sensor UAV Navigation with a Hybrid Federated Fusion Architecture",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Resilient Multi-Sens",
+      "id": "method_pap_s2_12e"
+    },
+    {
+      "node_type": "paper",
+      "label": "Stargate: Multimodal Sensor Fusion for Autonomous Navigation on Miniaturized UAVs",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Stargate: Multimodal",
+      "id": "method_pap_s2_4c6"
+    },
+    {
+      "node_type": "paper",
+      "label": "Toward Embodied Intelligence: An Autonomous Exploration System for Multimodal UAV",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Toward Embodied Inte",
+      "id": "method_pap_s2_9b4"
+    },
+    {
+      "node_type": "paper",
+      "label": "Graph-Native Attention Acceleration for Attack Detection in Cyber-Physical Systems",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23414v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23396v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "DRL-Based UAV Autonomous Navigation and Obstacle Avoidance with LiDAR and Depth Camera Fusion",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_DRL-Based UAV Autono",
+      "id": "method_pap_s2_906"
+    },
+    {
+      "node_type": "paper",
+      "label": "Marine-Inspired Multimodal Sensor Fusion and Neuromorphic Processing for Autonomous Navigation in Unstructured Subaquatic Environments",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_9355355f0f7196198f425d42a6b742460afc6251"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Marine-Inspired Mult",
+      "id": "method_pap_s2_935"
+    },
+    {
+      "node_type": "paper",
+      "label": "Evidential adaptive multimodal fusion for road scenes analysis in case of sensor failures and adverse weather conditions. (Fusion multimodale \u00e9videntielle adaptative pour la navigation du v\u00e9hicule intelligent en cas de pannes de capteurs et de conditions m\u00e9t\u00e9orologiques d\u00e9grad\u00e9es)",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Evidential adaptive ",
+      "id": "method_pap_s2_ec3"
+    },
+    {
+      "node_type": "paper",
+      "label": "Adaptive UAV Navigation Fusion with Scene Matching and Mixed Credibility UKF",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_374f266460b00b975433c068591487f076e5ba51"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Adaptive UAV Navigat",
+      "id": "method_pap_s2_374"
+    },
+    {
+      "node_type": "paper",
+      "label": "Predicting Multiple Clinical Outcomes Related to Functional Recovery and Social Isolation Among Older Adults After Lower-Limb Fracture or Hip Replacement",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23531v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Multisensor Measurement of Train Driver Mental Fatigue: From Simulation to Reality",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23361v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Controllable blind deblurring with diffusion models",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23343v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_A Multi-Sensor Fusio",
+      "id": "method_pap_s2_0c4"
+    },
+    {
+      "node_type": "paper",
+      "label": "Review of Navigation Methods for UAV-Based Parcel Delivery",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Review of Navigation",
+      "id": "method_pap_s2_20a"
+    },
+    {
+      "node_type": "paper",
+      "label": "Intelligent Image Processing System for UAV Navigation",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd"
+    },
+    {
+      "node_type": "method",
+      "label": "FusionMethod_Intelligent Image Pr",
+      "id": "method_pap_s2_d3f"
+    },
+    {
+      "node_type": "paper",
+      "label": "Reward-Free Continual Adaptation for Resilient Space Robots",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23452v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Quantum-enhanced sensing in a driven-dissipative system via chiral waveguide",
+      "tier": "tier_1_core",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23433v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "OptiSight: Bridging Semantic Reasoning and Geometric Control for Embodied Navigation",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23354v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "AT-ADD: A Benchmark and Challenge for Robust and All-Type Audio Deepfake Detection",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23437v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Act with Intent: Distilling Behavior Intent for Vision-Language-Action Models",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23478v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23473v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Towards Comprehensive Basketball Understanding",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23435v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Provably adaptive sampling with uniform and remasking discrete diffusion models",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23554v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Robustness of Anomaly Detection Models for Industrial Control Systems under Training-Time Data Contamination",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23547v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "FixAnything: 3D-Consistent Rendering Refinement via Video Generative Priors",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23549v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "ConvergeFlow: Language Flow with Provable Convergence to Token Embeddings",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23551v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23541v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Asymptotics for Model Selection in Probabilistic Principal Component Analysis",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23513v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "From Natural Language Policies to Executable Obligations: A Verification Harness for Dependable In-Car LLM Agents",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23282v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Fair Dynamic Operating Envelopes using Distributed Multi-Period Optimal Power Flow and Jain Index for Active Distribution Networks",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23444v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Robustness of IR Models to Collection Growth",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23419v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Right-Sizing LLM-Agent Decomposition in VAT Determination: A Pilot Controlled Sweep",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23395v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Dual-Isotope Sympathetic Cooling in a Long Ion Chain",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23386v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon, Whole-Repository Stack Migration?",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23564v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Chimera: Efficient Multi-Vector Retrieval via GPU-CPU Co-Processing",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23553v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Strong Lensing Cosmology with Population-level Calibrated Neural Ratio Estimation",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23534v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Penalized likelihood estimation of probability density functions using compositional splines",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23512v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23477v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "How to Train a Critic Stably and Efficiently",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23566v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "EG-ARSA: An Expert-Grounded Open Model for Visual Road Safety Auditing in Low-Resource Settings",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23563v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Prime Agent: A Self-Improving RLM Harness",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23552v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "ProxyFormer: A Dual-Stream Proxy Architecture for Ultra-Long Context and High-Resolution Generation",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23463v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Walking on the DARKSIDE",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23370v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Spotter: Efficient Urban Visual Localization via Geo-Referenced Facade Landmarks in GPS-Degraded Environments",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23290v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Roles of vortices and turbulent eddies in particle preferential concentration and deposition in the human respiratory tract",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23278v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Formalizing and Automating Fine-Grained Move Refactorings Across Methods",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23377v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Performance Evaluation of a High-Granularity LYSO-SiPM-Based Position-Sensitive Detector for a One-Shot Gamma-Scanning System with Sub-Millimeter Spatial Resolution",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23371v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Dissipation-induced Sachdev-Ye-Kitaev physics in many-body cavity quantum electrodynamics",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23557v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Diffractive optical element for super-Gaussian beam shaping on intersatellite optical communications",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23532v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "The Measurement Revolution? Credible Measurement and Inference in the Age of AI",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23524v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Mitigating Reasoning-Induced Misalignment via Safety-Direction Penalty",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23497v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Long-Horizon Audio-Visual Generation for Persistent Stories and Interactive Worlds",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23383v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "ReWorld: An Interactive World Model with Long-Horizon Memory",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23565v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Quaternionic Hermitian Band Geometry in Four Dimensions: Realization on $S^4$ and Obstruction on $T^4$",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23556v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "The number of sum-free subsets of lattice cubes",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23544v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Non-Abelian Spin Counting of Ordered Stochastic Trajectories: Reentrant Finite-Time Chern Numbers",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23533v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "From arithmetic spectra to a quantum-corrected black hole geometry",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23528v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Wall-crossing for equivariant DT4 invariants",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23515v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Riesz Energy Subset Selection in the Euclidean Plane is NP-Hard",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23506v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Quantitative Logarithmic Chowla Correlations Uniformly over Growing Shifts",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23500v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Evaluating the effects of policy interventions subject to early adoption: A case study of prescription drug monitoring programs and opioid dispensing",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23472v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Interpretable AI with Local Distillation",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23538v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Adapter-Based Few-Shot Continual Learning for Malicious Packet Recognition",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23536v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "The ALMA EGO-10 Survey of Massive Protoclusters: Correlation of 1.3 mm Continuum Source Clustering with Evolutionary State",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23527v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Disentangling propagation effects from Fast Radio Burst spectra: An analysis on simulated data",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23522v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Linear Hashing is Not That Awesome",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23502v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23493v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Primal--Dual Alternating Neural Learning for Timely Classification with Performance Guarantees",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23480v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Physics-Constrained Deep Learning Model for Contactless Blood Pressure Monitoring from Triaxial Bodyseismography",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23562v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Flux-induced Aharonov-Bohm Oscillation in the Tunneling Spectroscopy of Kitaev Spin Liquids",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23561v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Two-loop renormalisation and Higgs phenomenology in the five-dimensional MSSM",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23555v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "When \"Do Not\" Is Not Deny: Security Rules in CLAUDE.md vs Built-In Controls",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23550v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Preparing for the Early eVolution Explorer: The Impact of Flare Temperature on Ozone Column Depth in Earth-Like Atmospheres",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23548v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Eulerian walkers on $\\mathbb{Z}^2$ have range exponent $2/3$",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23545v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "How AI Assistance Affects Human Skill Development: A Study of Learning with Logic Puzzles",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23543v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Characterizing Necessary Losers to Explain Tournaments Losers",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23446v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Giant Surface-driven Nonlinear Hall Effect in BiTeCl at Room Temperature",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23368v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Temporal Property-driven Design Space Exploration with Reinforcement Learning for Cyber-Physical Systems",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23440v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "RIS-Assisted Radar-Communication Coexistence: Detection Analysis with Channel Uncertainties",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23422v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Adversarial Entropy Inflation Against Gumbel-Based Inference Verification",
+      "tier": "tier_2_background",
+      "venue": "Academic Venue",
+      "id": "pap_arxiv_2608.23375v1"
+    },
+    {
+      "node_type": "paper",
+      "label": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "venue": "IEEE Transactions",
+      "doi": null,
+      "id": "pap_01a03b89df03_862b54fb5f54"
+    },
+    {
+      "node_type": "dataset",
+      "label": "A custom UAV dataset containing time-domain plots, short-time Fourier transform (STFT) plots, continuous wavelet transform (CWT) plots, and Wigner-Ville distribution (WVD) plots",
+      "id": "dataset_a_custom_uav_dataset_containing_time-domain_plots,_short-time_fourier_transform_(stft)_plots,_continuous_wavelet_transform_(cwt)_plots,_and_wigner-ville_distribution_(wvd)_plots"
+    },
+    {
+      "node_type": "method",
+      "label": "A multimodal, multi-sensor fusion approach combini",
+      "id": "method_a_multimodal,_multi-sensor_fus"
+    },
+    {
+      "node_type": "method",
+      "label": "A multimodal, multi-sensor fusion approach combini",
+      "id": "method_a_multimodal,_multi-sensor_fusion_approach_combini"
+    },
+    {
+      "node_type": "method",
+      "label": "Single-view signal-representation models",
+      "id": "method_single-view_signal-representation_models"
+    },
+    {
+      "node_type": "method",
+      "label": "Non-fused detection configurations",
+      "id": "method_non-fused_detection_configurations"
+    },
+    {
+      "node_type": "method",
+      "label": "Standard extended Kalman filter (implied comparator)",
+      "id": "method_standard_extended_kalman_filter_(implied_comparator)"
+    },
+    {
+      "node_type": "paper",
+      "label": "Scalable Multi-Agent Collaboration via Hierarchical Reflection",
+      "venue": null,
+      "doi": null,
+      "id": "pap_e2e_001"
+    },
+    {
+      "node_type": "dataset",
+      "label": "Standard academic benchmarks",
+      "id": "dataset_standard_academic_benchmarks"
+    },
+    {
+      "node_type": "method",
+      "label": "Algorithmic framework.",
+      "id": "method_algorithmic_framework."
+    },
+    {
+      "node_type": "method",
+      "label": "Standard baseline models",
+      "id": "method_standard_baseline_models"
+    },
+    {
+      "node_type": "paper",
+      "label": "Stateful Residual Anomaly",
+      "id": "pap_test_mcp_001"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "uses",
+      "source": "pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f",
+      "target": "method_pap_s2_073",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_073236e43aa0f404b1f2431a41600c947bc32e1f",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+      "target": "method_pap_s2_51c",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e",
+      "target": "method_pap_s2_b6f",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_b6f7983a7ffd4f50c7f5a4db9753c54802aa1d0e",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e",
+      "target": "method_pap_s2_d77",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_d77702e49c5f569c91b23bc27dd24b919c16f60e",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d",
+      "target": "method_pap_s2_ed6",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_ed6affd13ca75d868d5583ae4d4ed5d3c9865d9d",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f",
+      "target": "method_pap_s2_a78",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_a78d6a1d75b286c213edaec4ccd0135a4eb5741f",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_96953f666995d9486f378402670a5c3952241e12",
+      "target": "method_pap_s2_969",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_96953f666995d9486f378402670a5c3952241e12",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+      "target": "method_pap_s2_0c1",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23503v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23503v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89",
+      "target": "method_pap_s2_12e",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_12e5e12e7cadc4bc3f7a5b2a699d833669a0ce89",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8",
+      "target": "method_pap_s2_4c6",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_4c6a3d6704e7b7548899c17c062452b0f1daacf8",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad",
+      "target": "method_pap_s2_9b4",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_9b491a465f2024226f398ae5782e3451a33cdaad",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23414v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23414v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23396v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23396v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066",
+      "target": "method_pap_s2_906",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_9069563cc12b1fdda1189cef4ba5119d17797066",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_9355355f0f7196198f425d42a6b742460afc6251",
+      "target": "method_pap_s2_935",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_9355355f0f7196198f425d42a6b742460afc6251",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465",
+      "target": "method_pap_s2_ec3",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_ec389de1be7da8104b4a6e1f83c3b4d00c25e465",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_374f266460b00b975433c068591487f076e5ba51",
+      "target": "method_pap_s2_374",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_374f266460b00b975433c068591487f076e5ba51",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23531v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23531v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23361v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23361v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23343v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23343v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+      "target": "method_pap_s2_0c4",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8",
+      "target": "method_pap_s2_20a",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_20a437bfcddb45880ce010d547aed9dd7790dff8",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd",
+      "target": "method_pap_s2_d3f",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_s2_d3f5f2c4e36942295b7806b58fed55a5aad378fd",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23452v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23452v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23433v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23433v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23354v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23354v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23437v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23437v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23478v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23478v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23473v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23473v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23435v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23435v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23554v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23554v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23547v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23547v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23549v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23549v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23551v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23551v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23541v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23541v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23513v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23513v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23282v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23282v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23444v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23444v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23419v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23419v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23395v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23395v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23386v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23386v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23564v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23564v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23553v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23553v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23534v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23534v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23512v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23512v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23477v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23477v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23566v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23566v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23563v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23563v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23552v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23552v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23463v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23463v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23370v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23370v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23290v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23290v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23278v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23278v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23377v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23377v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23371v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23371v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23557v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23557v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23532v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23532v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23524v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23524v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23497v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23497v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23383v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23383v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23565v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23565v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23556v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23556v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23544v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23544v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23533v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23533v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23528v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23528v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23515v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23515v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23506v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23506v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23500v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23500v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23472v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23472v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23538v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23538v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23536v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23536v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23527v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23527v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23522v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23522v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23502v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23502v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23493v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23493v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23480v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23480v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23562v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23562v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23561v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23561v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23555v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23555v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23550v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23550v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23548v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23548v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23545v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23545v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23543v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23543v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23446v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23446v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23368v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23368v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23440v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23440v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23422v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23422v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_arxiv_2608.23375v1",
+      "target": "method_pap_arxiv_",
+      "key": 0
+    },
+    {
+      "relation": "evaluates_on",
+      "source": "pap_arxiv_2608.23375v1",
+      "target": "dataset_fixed_wing_uav_telemetry",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_01a03b89df03_862b54fb5f54",
+      "target": "dataset_a_custom_uav_dataset_containing_time-domain_plots,_short-time_fourier_transform_(stft)_plots,_continuous_wavelet_transform_(cwt)_plots,_and_wigner-ville_distribution_(wvd)_plots",
+      "key": 0
+    },
+    {
+      "relation": "improves",
+      "source": "method_a_multimodal,_multi-sensor_fusion_approach_combini",
+      "target": "method_single-view_signal-representation_models",
+      "key": 0
+    },
+    {
+      "relation": "improves",
+      "source": "method_a_multimodal,_multi-sensor_fusion_approach_combini",
+      "target": "method_non-fused_detection_configurations",
+      "key": 0
+    },
+    {
+      "relation": "improves",
+      "source": "method_a_multimodal,_multi-sensor_fusion_approach_combini",
+      "target": "method_standard_extended_kalman_filter_(implied_comparator)",
+      "key": 0
+    },
+    {
+      "relation": "uses",
+      "source": "pap_e2e_001",
+      "target": "dataset_standard_academic_benchmarks",
+      "key": 0
+    },
+    {
+      "relation": "improves",
+      "source": "method_algorithmic_framework.",
+      "target": "method_standard_baseline_models",
+      "key": 0
+    }
+  ]
+}

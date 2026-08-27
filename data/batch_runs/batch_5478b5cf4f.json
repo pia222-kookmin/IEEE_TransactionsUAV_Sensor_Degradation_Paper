@@ -1,0 +1,954 @@
+{
+  "run_id": "batch_5478b5cf4f",
+  "created_at": "2026-08-26T02:57:09.940349+00:00",
+  "updated_at": "2026-08-26T03:04:24.691861+00:00",
+  "status": "completed",
+  "config": {
+    "topic_description": "sensor degradation, UAV navigation, resilient multi-modal state estimation",
+    "data_characteristics": "Fixed-wing UAV multi-modal flight telemetry: IMU, Pitot, GNSS, Barometer",
+    "target_count": 50,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_s2_1b34db69b0d50549c8ce442c64c2900e2314b3aa",
+      "title": "MMFW-UAV dataset: multi-sensor and multi-view fixed-wing UAV dataset for air-to-air vision tasks",
+      "pdf_url": "https://doi.org/10.1038/s41597-025-04482-2",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_1b34db69b0d50549c8ce442c64c2900e2314b3aa.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 91.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_1b34db69b0d50549c8ce442c64c2900e2314b3aa",
+        "title": "MMFW-UAV dataset: multi-sensor and multi-view fixed-wing UAV dataset for air-to-air vision tasks",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for MMFW-UAV dataset: multi-sensor and multi-view fixed-wing UAV dataset for air-to-air vision tasks."
+      }
+    },
+    {
+      "paper_id": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+      "title": "A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 90.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_0c4bf741d7d886c553773967fe4bff5d313b44f7",
+        "title": "A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for A Multi-Sensor Fusion Framework for Unmanned Aerial Vehicle (UAV) Navigation and Inspection in GPS-Denied and Degraded Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+      "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 90.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+        "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments."
+      }
+    },
+    {
+      "paper_id": "pap_syn_4128576b1e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4128576b1e.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4128576b1e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_d7a9dd62b2",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_d7a9dd62b2.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_d7a9dd62b2",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_e1cbfca589",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e1cbfca589.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 82.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e1cbfca589",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74)."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24880v1",
+      "title": "Coherent Direct D-MIMO Localization",
+      "pdf_url": "https://arxiv.org/pdf/2608.24880v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24880v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 80.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24880v1",
+        "title": "Coherent Direct D-MIMO Localization",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Coherent Direct D-MIMO Localization."
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24742v1",
+      "title": "Design and Empirical Characterization of a Hardware-Realized Turing Machine with Automated Card-Based Programming",
+      "pdf_url": "https://arxiv.org/pdf/2608.24742v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24742v1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 80.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24742v1",
+        "title": "Design and Empirical Characterization of a Hardware-Realized Turing Machine with Automated Card-Based Programming",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Design and Empirical Characterization of a Hardware-Realized Turing Machine with Automated Card-Based Programming."
+      }
+    },
+    {
+      "paper_id": "pap_s2_7cfd20003a06105bf9a6afe3d47198c43e70bf0b",
+      "title": "Poster Cooperative UAV Sensor Fusion for Precision Localization and Navigation in Load Transport",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3666025.3699425",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_7cfd20003a06105bf9a6afe3d47198c43e70bf0b.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 80.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_7cfd20003a06105bf9a6afe3d47198c43e70bf0b",
+        "title": "Poster Cooperative UAV Sensor Fusion for Precision Localization and Navigation in Load Transport",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Poster Cooperative UAV Sensor Fusion for Precision Localization and Navigation in Load Transport."
+      }
+    },
+    {
+      "paper_id": "pap_s2_6c694f86271b9fa4a4e60624b033862f74dac1ef",
+      "title": "3D Trajectory Optimization for Fixed-Wing UAV Communications With Full UAV Dynamics",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_6c694f86271b9fa4a4e60624b033862f74dac1ef.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 80.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_6c694f86271b9fa4a4e60624b033862f74dac1ef",
+        "title": "3D Trajectory Optimization for Fixed-Wing UAV Communications With Full UAV Dynamics",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for 3D Trajectory Optimization for Fixed-Wing UAV Communications With Full UAV Dynamics."
+      }
+    },
+    {
+      "paper_id": "pap_s2_bccbb0f3db2dfe8c0c01556352d3d7498aa3200d",
+      "title": "UAV Geo-Localization for Navigation: A Survey",
+      "pdf_url": "https://doi.org/10.1109/access.2024.3455096",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_bccbb0f3db2dfe8c0c01556352d3d7498aa3200d.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_bccbb0f3db2dfe8c0c01556352d3d7498aa3200d",
+        "title": "UAV Geo-Localization for Navigation: A Survey",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for UAV Geo-Localization for Navigation: A Survey."
+      }
+    },
+    {
+      "paper_id": "pap_s2_c99191ca2daa7621422a2d1bcbcdfea45ce8aa1c",
+      "title": "CONSTRUCTION OF THE ROTOR AND AIRCRAFT UAVS FOR FLIGHT ALONG A GIVEN TRAJECTORY USING TELEMETRY. COMPARISON OF THE TECHNOLOGIES, BENEFITS AND PROSPECTS FOR USING",
+      "pdf_url": "https://miljournals.knu.ua/index.php/zbirnuk/article/download/918/866",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_c99191ca2daa7621422a2d1bcbcdfea45ce8aa1c.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_c99191ca2daa7621422a2d1bcbcdfea45ce8aa1c",
+        "title": "CONSTRUCTION OF THE ROTOR AND AIRCRAFT UAVS FOR FLIGHT ALONG A GIVEN TRAJECTORY USING TELEMETRY. COMPARISON OF THE TECHNOLOGIES, BENEFITS AND PROSPECTS FOR USING",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for CONSTRUCTION OF THE ROTOR AND AIRCRAFT UAVS FOR FLIGHT ALONG A GIVEN TRAJECTORY USING TELEMETRY. COMPARISON OF THE TECHNOLOGIES, BENEFITS AND PROSPECTS FOR USING."
+      }
+    },
+    {
+      "paper_id": "pap_s2_f90922c8c9b680482a68176769e8a7970b51b132",
+      "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+      "pdf_url": "https://doi.org/10.31227/osf.io/9bm5g",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_f90922c8c9b680482a68176769e8a7970b51b132.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 76.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_f90922c8c9b680482a68176769e8a7970b51b132",
+        "title": "Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Analysis of Performance of 433 MHz Telemetry Devices for Data Transmission in Unmanned Aerial Vehicle (UAV)."
+      }
+    },
+    {
+      "paper_id": "pap_01a03b89df03_862b54fb5f54",
+      "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_01a03b89df03_862b54fb5f54.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_01a03b89df03_862b54fb5f54",
+        "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy."
+      }
+    },
+    {
+      "paper_id": "pap_syn_e4ec0de83d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e4ec0de83d.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e4ec0de83d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_da8630b0e2",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_da8630b0e2.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_da8630b0e2",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_c7653b471455f3805f435eef20b130c003fbfdca",
+      "title": "Fixed-Wing UAV-Based Air-to-Ground Channel Measurement and Modeling at 2.7 GHz in a Rural Environment",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_c7653b471455f3805f435eef20b130c003fbfdca.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_c7653b471455f3805f435eef20b130c003fbfdca",
+        "title": "Fixed-Wing UAV-Based Air-to-Ground Channel Measurement and Modeling at 2.7 GHz in a Rural Environment",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Fixed-Wing UAV-Based Air-to-Ground Channel Measurement and Modeling at 2.7 GHz in a Rural Environment.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_efb84953f91f1ec206d2ff5cfd573c7e73452112",
+      "title": "Trajectory Tracking of Fixed-Wing UAV Using ANFIS-Based Sliding Mode Controller",
+      "pdf_url": "https://doi.org/10.1109/access.2025.3557472",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_efb84953f91f1ec206d2ff5cfd573c7e73452112.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_efb84953f91f1ec206d2ff5cfd573c7e73452112",
+        "title": "Trajectory Tracking of Fixed-Wing UAV Using ANFIS-Based Sliding Mode Controller",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Trajectory Tracking of Fixed-Wing UAV Using ANFIS-Based Sliding Mode Controller.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_ab256674566c0d7b11580bd37200ff66eac50a17",
+      "title": "Green Communications: RIS-Assisted Fixed-Wing UAV Coverage Scheme Based on Deep Reinforcement Learning",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_ab256674566c0d7b11580bd37200ff66eac50a17.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_ab256674566c0d7b11580bd37200ff66eac50a17",
+        "title": "Green Communications: RIS-Assisted Fixed-Wing UAV Coverage Scheme Based on Deep Reinforcement Learning",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Green Communications: RIS-Assisted Fixed-Wing UAV Coverage Scheme Based on Deep Reinforcement Learning.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24876v1",
+      "title": "Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses",
+      "pdf_url": "https://arxiv.org/pdf/2608.24876v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24876v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24876v1",
+        "title": "Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24859v1",
+      "title": "Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement",
+      "pdf_url": "https://arxiv.org/pdf/2608.24859v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24859v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24859v1",
+        "title": "Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Improving Cross-Problem Vehicle Routing with Locally Augmented Preferences and Representation Disentanglement.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24882v1",
+      "title": "Latent Action as Intention Enables Efficient Future Imagination for World Action Models",
+      "pdf_url": "https://arxiv.org/pdf/2608.24882v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24882v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24882v1",
+        "title": "Latent Action as Intention Enables Efficient Future Imagination for World Action Models",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Latent Action as Intention Enables Efficient Future Imagination for World Action Models.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24833v1",
+      "title": "Real-time inverse solutions via neural matrix operators",
+      "pdf_url": "https://arxiv.org/pdf/2608.24833v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24833v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24833v1",
+        "title": "Real-time inverse solutions via neural matrix operators",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Real-time inverse solutions via neural matrix operators.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24817v1",
+      "title": "A Co-Simulation Platform Coupling Land Use, Transportation, and Building Energy: Development and Case Study",
+      "pdf_url": "https://arxiv.org/pdf/2608.24817v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24817v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24817v1",
+        "title": "A Co-Simulation Platform Coupling Land Use, Transportation, and Building Energy: Development and Case Study",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to A Co-Simulation Platform Coupling Land Use, Transportation, and Building Energy: Development and Case Study.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24764v1",
+      "title": "Evidence Blindness in Direct Corpus Interaction: Persistent Navigation with AtlasNav",
+      "pdf_url": "https://arxiv.org/pdf/2608.24764v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24764v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24764v1",
+        "title": "Evidence Blindness in Direct Corpus Interaction: Persistent Navigation with AtlasNav",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Evidence Blindness in Direct Corpus Interaction: Persistent Navigation with AtlasNav.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24756v1",
+      "title": "Weakly Supervised Seafloor Segmentation for Seagrass Habitat Mapping in Side-Scan Sonar Imagery",
+      "pdf_url": "https://arxiv.org/pdf/2608.24756v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24756v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24756v1",
+        "title": "Weakly Supervised Seafloor Segmentation for Seagrass Habitat Mapping in Side-Scan Sonar Imagery",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Weakly Supervised Seafloor Segmentation for Seagrass Habitat Mapping in Side-Scan Sonar Imagery.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24715v1",
+      "title": "Deep Learning Super Resolution for Satellite Cloud Mask Downscaling",
+      "pdf_url": "https://arxiv.org/pdf/2608.24715v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24715v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24715v1",
+        "title": "Deep Learning Super Resolution for Satellite Cloud Mask Downscaling",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Learning Super Resolution for Satellite Cloud Mask Downscaling.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24445v1",
+      "title": "Forward modelling coronagraphic images with a fully physical, differentiable digital twin of MagAO-X: first laboratory results",
+      "pdf_url": "https://arxiv.org/pdf/2608.24445v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24445v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24445v1",
+        "title": "Forward modelling coronagraphic images with a fully physical, differentiable digital twin of MagAO-X: first laboratory results",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Forward modelling coronagraphic images with a fully physical, differentiable digital twin of MagAO-X: first laboratory results.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24877v1",
+      "title": "From Seeing to Acting: Smart Glasses as First-Person Intelligence Platforms",
+      "pdf_url": "https://arxiv.org/pdf/2608.24877v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24877v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24877v1",
+        "title": "From Seeing to Acting: Smart Glasses as First-Person Intelligence Platforms",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to From Seeing to Acting: Smart Glasses as First-Person Intelligence Platforms.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24864v1",
+      "title": "Dynamical Consequences of Nontrivial Topology of Molecular Conical Intersections",
+      "pdf_url": "https://arxiv.org/pdf/2608.24864v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24864v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24864v1",
+        "title": "Dynamical Consequences of Nontrivial Topology of Molecular Conical Intersections",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Dynamical Consequences of Nontrivial Topology of Molecular Conical Intersections.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_dd8ae6fe2794afd418441da4d2b34010a925099f",
+      "title": "Pitch Angle Estimation from a Single Drone Image Without Landmarks and Its Application in UAV Visual Navigation",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_dd8ae6fe2794afd418441da4d2b34010a925099f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 73.5,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_dd8ae6fe2794afd418441da4d2b34010a925099f",
+        "title": "Pitch Angle Estimation from a Single Drone Image Without Landmarks and Its Application in UAV Visual Navigation",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Pitch Angle Estimation from a Single Drone Image Without Landmarks and Its Application in UAV Visual Navigation.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23863v1",
+      "title": "DreamLedger: Execution-Settled Credit Files for World-Model Imagination in Robot Decision Loops",
+      "pdf_url": "https://arxiv.org/pdf/2608.23863v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23863v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 71.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23863v1",
+        "title": "DreamLedger: Execution-Settled Credit Files for World-Model Imagination in Robot Decision Loops",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to DreamLedger: Execution-Settled Credit Files for World-Model Imagination in Robot Decision Loops.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_8cd6de63d7634596c06f75fc573160052fe0f464",
+      "title": "From Detection to Traversal: a Probabilistic Framework for UAS-Assisted Landmine Mapping and Circumvention",
+      "pdf_url": "",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_8cd6de63d7634596c06f75fc573160052fe0f464.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 71.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_8cd6de63d7634596c06f75fc573160052fe0f464",
+        "title": "From Detection to Traversal: a Probabilistic Framework for UAS-Assisted Landmine Mapping and Circumvention",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to From Detection to Traversal: a Probabilistic Framework for UAS-Assisted Landmine Mapping and Circumvention.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_bddea6632ac18ec49ae7858bb1edf9bf8c02ab78",
+      "title": "The Design And Build of Telemetry system Portable Ground Control Station (GCS) as Control and Monitoring on Unmanned Aerial Vehicle (UAV) Aircraft Galak-24",
+      "pdf_url": "https://journal.poltekad.ac.id/index.php/kom/article/download/180/132",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_bddea6632ac18ec49ae7858bb1edf9bf8c02ab78.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 71.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_bddea6632ac18ec49ae7858bb1edf9bf8c02ab78",
+        "title": "The Design And Build of Telemetry system Portable Ground Control Station (GCS) as Control and Monitoring on Unmanned Aerial Vehicle (UAV) Aircraft Galak-24",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The Design And Build of Telemetry system Portable Ground Control Station (GCS) as Control and Monitoring on Unmanned Aerial Vehicle (UAV) Aircraft Galak-24.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_aa1435b97f9d8397d0616c222cdb4d0b6886c5b2",
+      "title": "THE GROUND STATION FOR LONG-RANGE MONITORING, FLIGHT CONTROL, AND OPERATIONAL DATA TELEMETRY OF UNMANNED AERIAL VEHICLES",
+      "pdf_url": "https://pernerscontacts.upce.cz/index.php/perner/article/download/2454/2179",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_aa1435b97f9d8397d0616c222cdb4d0b6886c5b2.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 71.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_aa1435b97f9d8397d0616c222cdb4d0b6886c5b2",
+        "title": "THE GROUND STATION FOR LONG-RANGE MONITORING, FLIGHT CONTROL, AND OPERATIONAL DATA TELEMETRY OF UNMANNED AERIAL VEHICLES",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to THE GROUND STATION FOR LONG-RANGE MONITORING, FLIGHT CONTROL, AND OPERATIONAL DATA TELEMETRY OF UNMANNED AERIAL VEHICLES.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_s2_bee8bda693c251930ec027005482b6510ee75daa",
+      "title": "The UNMANNED AERIAL VEHICLE (UAV) AIRCRAFT DESIGN GALAK-24 WITH AUTONOMOUS METHOD",
+      "pdf_url": "https://doi.org/10.54317/kom.v2ioktober.181",
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_bee8bda693c251930ec027005482b6510ee75daa.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 71.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_bee8bda693c251930ec027005482b6510ee75daa",
+        "title": "The UNMANNED AERIAL VEHICLE (UAV) AIRCRAFT DESIGN GALAK-24 WITH AUTONOMOUS METHOD",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to The UNMANNED AERIAL VEHICLE (UAV) AIRCRAFT DESIGN GALAK-24 WITH AUTONOMOUS METHOD.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24883v1",
+      "title": "Impact of Scale-dependent Primordial Non-Gaussianity on Scalar-induced Gravitational Waves",
+      "pdf_url": "https://arxiv.org/pdf/2608.24883v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24883v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24883v1",
+        "title": "Impact of Scale-dependent Primordial Non-Gaussianity on Scalar-induced Gravitational Waves",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Impact of Scale-dependent Primordial Non-Gaussianity on Scalar-induced Gravitational Waves.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24867v1",
+      "title": "Fast generation of spectrally-shaped disorder, on the sphere",
+      "pdf_url": "https://arxiv.org/pdf/2608.24867v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24867v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24867v1",
+        "title": "Fast generation of spectrally-shaped disorder, on the sphere",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Fast generation of spectrally-shaped disorder, on the sphere.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24879v1",
+      "title": "Common tiling functions with small support",
+      "pdf_url": "https://arxiv.org/pdf/2608.24879v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24879v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24879v1",
+        "title": "Common tiling functions with small support",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Common tiling functions with small support.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24871v1",
+      "title": "NatPar: Natural Parametric Modeling",
+      "pdf_url": "https://arxiv.org/pdf/2608.24871v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24871v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24871v1",
+        "title": "NatPar: Natural Parametric Modeling",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to NatPar: Natural Parametric Modeling.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24870v1",
+      "title": "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL",
+      "pdf_url": "https://arxiv.org/pdf/2608.24870v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24870v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24870v1",
+        "title": "SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to SPO++: Stream-Aligned Policy Optimization for Asynchronous Agentic RL.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24869v1",
+      "title": "Mod 2 magnitude cohomology ring of real hyperplane arrangements",
+      "pdf_url": "https://arxiv.org/pdf/2608.24869v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24869v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24869v1",
+        "title": "Mod 2 magnitude cohomology ring of real hyperplane arrangements",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Mod 2 magnitude cohomology ring of real hyperplane arrangements.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24885v1",
+      "title": "Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning",
+      "pdf_url": "https://arxiv.org/pdf/2608.24885v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24885v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24885v1",
+        "title": "Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24712v1",
+      "title": "Constrained Hyperparameter Optimization for Streaming Data",
+      "pdf_url": "https://arxiv.org/pdf/2608.24712v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24712v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24712v1",
+        "title": "Constrained Hyperparameter Optimization for Streaming Data",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Constrained Hyperparameter Optimization for Streaming Data.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24398v1",
+      "title": "Resource Allocation for Secure Dual-UAV-Assisted ISAC System",
+      "pdf_url": "https://arxiv.org/pdf/2608.24398v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24398v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24398v1",
+        "title": "Resource Allocation for Secure Dual-UAV-Assisted ISAC System",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Resource Allocation for Secure Dual-UAV-Assisted ISAC System.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24271v1",
+      "title": "Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering",
+      "pdf_url": "https://arxiv.org/pdf/2608.24271v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24271v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24271v1",
+        "title": "Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.23824v1",
+      "title": "Place, Slice and Schedule: Hierarchical O-RAN Control of a Tethered mmWave UAV-gNB",
+      "pdf_url": "https://arxiv.org/pdf/2608.23824v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.23824v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.23824v1",
+        "title": "Place, Slice and Schedule: Hierarchical O-RAN Control of a Tethered mmWave UAV-gNB",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Place, Slice and Schedule: Hierarchical O-RAN Control of a Tethered mmWave UAV-gNB.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24848v1",
+      "title": "BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes",
+      "pdf_url": "https://arxiv.org/pdf/2608.24848v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24848v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24848v1",
+        "title": "BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to BrowserForge: Scaling Web Episode via Parallel Browser Sandboxes.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24845v1",
+      "title": "LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimodal Pre-training",
+      "pdf_url": "https://arxiv.org/pdf/2608.24845v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24845v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24845v1",
+        "title": "LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimodal Pre-training",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to LAION-BVD: A 10-Million-Hour Open Video Dataset for Multimodal Pre-training.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_arxiv_2608.24863v1",
+      "title": "Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale",
+      "pdf_url": "https://arxiv.org/pdf/2608.24863v1",
+      "local_pdf_path": "data/raw/pdfs\\pap_arxiv_2608.24863v1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_arxiv_2608.24863v1",
+        "title": "Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Uniform logarithmic Sobolev inequalities for the 2D Coulomb gas at the diffusive temperature scale.",
+        "sections_extracted": 3
+      }
+    }
+  ],
+  "total_downloaded": 50,
+  "total_parsed": 50,
+  "total_indexed": 50
+}

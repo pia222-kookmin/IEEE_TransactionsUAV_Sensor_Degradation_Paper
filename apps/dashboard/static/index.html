@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Research Automation Dashboard</title>
+  <!-- Google Fonts & CDN Libraries -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body class="dark-theme">
+  <div class="dashboard-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">AI</div>
+        <div class="brand-text">
+          <h2>ResearchOS</h2>
+          <span>Autonomous Harness</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" data-tab="overview">
+          <span class="nav-icon">📊</span>
+          <span class="nav-label">Research Overview</span>
+        </button>
+        <button class="nav-item" data-tab="explorer">
+          <span class="nav-icon">🔍</span>
+          <span class="nav-label">Paper Explorer</span>
+        </button>
+        <button class="nav-item" data-tab="graph">
+          <span class="nav-icon">🕸️</span>
+          <span class="nav-label">Research Graph</span>
+        </button>
+        <button class="nav-item" data-tab="experiments">
+          <span class="nav-icon">⚡</span>
+          <span class="nav-label">Experiment Dashboard</span>
+        </button>
+      </nav>
+
+      <div class="system-status">
+        <div class="status-indicator online"></div>
+        <div class="status-info">
+          <span class="status-title">System Active</span>
+          <span class="status-sub">Hybrid Router & MCP Online</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Header -->
+      <header class="top-header">
+        <div class="header-title">
+          <h1 id="pageTitle">Research Overview</h1>
+          <p id="pageSubtitle">Comprehensive analysis and intelligence across multi-paper corpus</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn btn-secondary" onclick="refreshDashboard()">새로고침</button>
+          <div class="active-badge">Phase 10 Production</div>
+        </div>
+      </header>
+
+      <!-- TAB 1: Research Overview -->
+      <section id="tab-overview" class="tab-content active">
+        <!-- KPI Metrics Grid -->
+        <div class="kpi-grid">
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Analyzed Papers</span>
+            <div class="kpi-value" id="kpiTotalPapers">-</div>
+            <span class="kpi-desc">arXiv & Semantic Scholar</span>
+          </div>
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Tier 1 Deep Read</span>
+            <div class="kpi-value highlight-cyan" id="kpiTier1Papers">-</div>
+            <span class="kpi-desc">12-Factor Full Breakdown</span>
+          </div>
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Discovered Gaps</span>
+            <div class="kpi-value highlight-purple" id="kpiTotalGaps">-</div>
+            <span class="kpi-desc">Unexplored Combinations</span>
+          </div>
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Top Proposal Score</span>
+            <div class="kpi-value highlight-green" id="kpiTopScore">-</div>
+            <span class="kpi-desc">IEEE Target Overall Fit</span>
+          </div>
+        </div>
+
+        <!-- Top Ranked Proposal Banner -->
+        <div class="hero-proposal glass-panel">
+          <div class="proposal-header">
+            <span class="badge badge-gold">Top #1 Ranked Research Proposal</span>
+            <span class="proposal-score" id="heroScore">Score: 81.8 / 100</span>
+          </div>
+          <h2 id="heroTitle" class="proposal-title">Loading Top Proposal...</h2>
+          <p id="heroHypothesis" class="proposal-hypothesis">Loading hypothesis...</p>
+          
+          <div class="radar-container">
+            <canvas id="proposalRadarChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Trends & Research Gaps Section -->
+        <div class="two-col-grid">
+          <div class="card glass-panel">
+            <h3>Publication Trends (2023 - 2026)</h3>
+            <div class="chart-container">
+              <canvas id="trendBarChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card glass-panel">
+            <h3>4-Stage Discovered Research Gaps</h3>
+            <div class="gaps-list" id="gapsContainer">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: Paper Explorer -->
+      <section id="tab-explorer" class="tab-content">
+        <!-- Search and Filter Bar -->
+        <div class="filter-bar glass-panel">
+          <div class="search-box">
+            <input type="text" id="paperSearchInput" placeholder="논문 제목, 초록, 기법 키워드 실시간 검색..." oninput="filterPapers()">
+          </div>
+          <div class="filter-controls">
+            <select id="tierFilter" onchange="filterPapers()">
+              <option value="all">모든 Tier 분류</option>
+              <option value="tier_1_core">Tier 1 (심층 독해)</option>
+              <option value="tier_2_background">Tier 2 (배경 컨텍스트)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Papers Table Grid -->
+        <div class="table-container glass-panel">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Paper ID</th>
+                <th>Title</th>
+                <th>Tier</th>
+                <th>Venue / Year</th>
+                <th>Score</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="papersTableBody">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TAB 3: Interactive Research Graph -->
+      <section id="tab-graph" class="tab-content">
+        <div class="graph-wrapper glass-panel">
+          <div class="graph-legend">
+            <span class="legend-item"><span class="dot dot-paper"></span> Paper (논문)</span>
+            <span class="legend-item"><span class="dot dot-method"></span> Method (알고리즘)</span>
+            <span class="legend-item"><span class="dot dot-dataset"></span> Dataset (데이터셋)</span>
+            <span class="legend-item"><span class="dot dot-gap"></span> Research Gap (연구공백)</span>
+          </div>
+          <div id="d3GraphCanvas" class="graph-svg-container"></div>
+        </div>
+      </section>
+
+      <!-- TAB 4: Experiment Dashboard -->
+      <section id="tab-experiments" class="tab-content">
+        <div class="kpi-grid">
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Running Experiments</span>
+            <div class="kpi-value highlight-cyan" id="expRunning">1</div>
+          </div>
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Completed Experiments</span>
+            <div class="kpi-value highlight-green" id="expCompleted">12</div>
+          </div>
+          <div class="kpi-card glass-panel">
+            <span class="kpi-label">Failed Experiments</span>
+            <div class="kpi-value" id="expFailed">0</div>
+          </div>
+        </div>
+
+        <div class="card glass-panel" style="margin-top: 1.5rem;">
+          <h3>Best Benchmark Results & Models</h3>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Model Name</th>
+                  <th>Dataset</th>
+                  <th>RMSE Error</th>
+                  <th>F1 Score</th>
+                  <th>Latency</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="experimentsTableBody">
+                <!-- Rendered via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Detail Modal -->
+  <div id="paperModal" class="modal-backdrop hidden" onclick="closeModal(event)">
+    <div class="modal-card glass-panel" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h2 id="modalTitle">Paper Details</h2>
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

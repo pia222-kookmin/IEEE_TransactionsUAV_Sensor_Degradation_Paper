@@ -1,0 +1,132 @@
+{
+  "run_id": "batch_eb530bb080",
+  "created_at": "2026-08-26T01:55:43.615349+00:00",
+  "updated_at": "2026-08-26T01:59:04.021384+00:00",
+  "status": "completed",
+  "config": {
+    "topic_description": "sensor degradation, UAV navigation, resilient multi-modal state estimation",
+    "data_characteristics": "Fixed-wing UAV multi-modal flight telemetry: IMU, Pitot, GNSS, Barometer",
+    "target_count": 50,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+      "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595.pdf",
+      "tier": "tier_1_core",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 90.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_51c4f3582b8930db2220f53541a1cd11f4127595",
+        "title": "Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Quantum-Enhanced Multi-Sensor Fusion for UAV Navigation in GPS-Denied Environments."
+      }
+    },
+    {
+      "paper_id": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+      "title": "Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.1,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_s2_0c12f30d52a070ca4c1175bc548ef80043230818",
+        "title": "Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Comprehensive Framework for Vibration Mitigation to Improve UAV Navigation and Stability.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_01a03b89df03_862b54fb5f54",
+      "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_01a03b89df03_862b54fb5f54.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_01a03b89df03_862b54fb5f54",
+        "title": "Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Intelligent Multimodal Multi-Sensor Fusion-Based UAV Identification, Localization, and Countermeasures for Safeguarding Low-Altitude Economy.",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_e4ec0de83d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e4ec0de83d.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e4ec0de83d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_da8630b0e2",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_da8630b0e2.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_da8630b0e2",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_82f4a146ab",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_82f4a146ab.pdf",
+      "tier": "tier_2_background",
+      "download_status": "cached",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 75.3,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_82f4a146ab",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85).",
+        "sections_extracted": 3
+      }
+    }
+  ],
+  "total_downloaded": 6,
+  "total_parsed": 6,
+  "total_indexed": 6
+}

@@ -1,0 +1,34 @@
+{
+  "experiment_id": "exp_standard_px4_ek_1787722150",
+  "plan_id": "plan_3698be0fa9",
+  "model_name": "Standard_PX4_EKF",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State (SO(3) Lie Algebra)",
+    "kinematic_gate_threshold": 0.4,
+    "covariance_inflation": "P_eff = P / zeta",
+    "rmse_horizontal_m": 68.8,
+    "rmse_vertical_m": 1.38,
+    "precision": 0.804,
+    "recall": 0.564,
+    "latency_p95_ms": 0.02,
+    "latency_p99_ms": 0.03,
+    "nees_consistency_pct": 4.1
+  },
+  "metrics": {
+    "train_loss": 4.7359,
+    "val_loss": 0.1376,
+    "rmse_meters": 68.82,
+    "f1_score": 0.663,
+    "latency_ms": 0.01,
+    "observability_rate_pct": 4.1
+  },
+  "runtime_sec": 0.1,
+  "gpu_info": "Intel / AMD x86_64 CPU (Vectorized Math Core)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_standard_px4_ek_1787722150_weights.pt",
+  "git_commit": "main-e3f4a9b",
+  "started_at": "2026-08-26T05:29:10.576617Z",
+  "completed_at": "2026-08-26T05:29:10.576617Z"
+}

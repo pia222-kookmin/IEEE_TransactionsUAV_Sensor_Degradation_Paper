@@ -1,0 +1,22 @@
+profile_id: ai_agents_daily
+keywords:
+  include:
+    - "AI agent"
+    - "agentic AI"
+    - "multi-agent system"
+    - "LLM reasoning"
+  exclude:
+    - "biological agent"
+categories:
+  - "cs.AI"
+  - "cs.CL"
+  - "cs.LG"
+date_window: rolling_7d
+sources:
+  - arxiv
+  - openalex
+  - crossref
+  - semantic_scholar
+  - github
+max_items_per_source: 10
+schedule: "0 6 * * *"

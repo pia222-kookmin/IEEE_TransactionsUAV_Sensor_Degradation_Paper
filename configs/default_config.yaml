@@ -1,0 +1,51 @@
+system:
+  name: "AI Research Agent Harness & Ontology System"
+  version: "0.1.0"
+  environment: "development"
+  data_root: "./data"
+
+storage:
+  raw_dir: "./data/raw"
+  derived_dir: "./data/derived"
+  artifacts_dir: "./data/artifacts"
+  database_url: "sqlite:///./data/research_harness.db"
+
+ingestion:
+  default_sources:
+    - name: "arxiv"
+      enabled: true
+      rate_limit_per_minute: 30
+    - name: "openalex"
+      enabled: true
+      rate_limit_per_minute: 60
+    - name: "semantic_scholar"
+      enabled: true
+      rate_limit_per_minute: 60
+    - name: "github"
+      enabled: false
+      rate_limit_per_minute: 30
+  topics:
+    - "agentic AI"
+    - "research ontology"
+    - "RAG memory"
+    - "scientific hypothesis generation"
+
+safety_and_approval:
+  auto_allowed_roles:
+    - "scout"
+    - "curator"
+    - "analyst"
+    - "synthesizer"
+    - "gap_agent"
+    - "learning_agent"
+  approval_required_actions:
+    - "external_email_dispatch"
+    - "external_code_execution"
+    - "dataset_download_untrusted"
+    - "manuscript_submission"
+  daily_cost_limit_usd: 10.0
+
+verification:
+  require_evidence_span_for_claims: true
+  require_dataset_metric_conditions_for_results: true
+  require_derived_from_traceability: true

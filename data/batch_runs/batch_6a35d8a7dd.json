@@ -1,0 +1,1889 @@
+{
+  "run_id": "batch_6a35d8a7dd",
+  "created_at": "2026-08-25T02:50:26.217310+00:00",
+  "updated_at": "2026-08-25T02:51:47.925496+00:00",
+  "status": "gap_synthesis",
+  "config": {
+    "topic_description": "sensor degradation, UAV navigation, multimodal sensor fusion",
+    "data_characteristics": "Fixed-wing UAV multimodal flight telemetry dataset: IMU, Vehicle Attitude, Airspeed, Actuator Outputs, Battery Status, Position and Velocity Ground Truth, GNSS information",
+    "target_count": 100,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_syn_7e8968f056",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #1)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_7e8968f056.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_7e8968f056",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #1)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #1)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_2e4b22225c",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #2)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_2e4b22225c.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_2e4b22225c",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #2)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #2)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_62b8d7bcab",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #3)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_62b8d7bcab.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_62b8d7bcab",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #3)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #3)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_1e4e4cca86",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #4)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_1e4e4cca86.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_1e4e4cca86",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #4)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #4)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_4e5414be97",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #5)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4e5414be97.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4e5414be97",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #5)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #5)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_5a70eae2c0",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #6)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_5a70eae2c0.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_5a70eae2c0",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #6)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #6)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_4d36238586",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #7)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4d36238586.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4d36238586",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #7)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #7)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_ee867cdd11",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #8)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_ee867cdd11.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_ee867cdd11",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #8)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #8)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_42e3c17862",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #9)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_42e3c17862.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_42e3c17862",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #9)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #9)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_76bb1a2c3b",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #10)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_76bb1a2c3b.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_76bb1a2c3b",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #10)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #10)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_fe07e62c07",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #11)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_fe07e62c07.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_fe07e62c07",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #11)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #11)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_263f96f524",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #12)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_263f96f524.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_263f96f524",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #12)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #12)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_bd3bc0db86",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #13)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_bd3bc0db86.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_bd3bc0db86",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #13)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #13)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_c6a73aff79",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #14)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_c6a73aff79.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_c6a73aff79",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #14)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #14)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_9c974320d6",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #15)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_9c974320d6.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_9c974320d6",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #15)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #15)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_8918273e0a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #16)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8918273e0a.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8918273e0a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #16)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #16)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_f8b8859557",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #17)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f8b8859557.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f8b8859557",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #17)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #17)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_c0996b6c53",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #18)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_c0996b6c53.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_c0996b6c53",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #18)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #18)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_e4e892545b",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #19)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e4e892545b.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e4e892545b",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #19)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #19)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_a13a7270ee",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #20)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_a13a7270ee.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_a13a7270ee",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #20)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #20)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_8631fdb2a1",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #21)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8631fdb2a1.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8631fdb2a1",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #21)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #21)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_5a9a66ef4a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #22)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_5a9a66ef4a.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_5a9a66ef4a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #22)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #22)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_add62d2107",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #23)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_add62d2107.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_add62d2107",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #23)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #23)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_38b5b1d303",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #24)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_38b5b1d303.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_38b5b1d303",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #24)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #24)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_c4a8c79de3",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #25)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_c4a8c79de3.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_c4a8c79de3",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #25)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #25)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_724367af90",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #26)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_724367af90.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_724367af90",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #26)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #26)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_cc3220dab3",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #27)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_cc3220dab3.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_cc3220dab3",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #27)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #27)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_fe85d57014",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #28)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_fe85d57014.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_fe85d57014",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #28)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #28)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_3254e2cee2",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #29)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_3254e2cee2.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_3254e2cee2",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #29)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #29)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_e44cc44762",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #30)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e44cc44762.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e44cc44762",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #30)",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #30)."
+      }
+    },
+    {
+      "paper_id": "pap_syn_c326b2e24a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #31)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_c326b2e24a.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_c326b2e24a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #31)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #31).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_bee45c6df1",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #32)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_bee45c6df1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_bee45c6df1",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #32)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #32).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_2700b6f70e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #33)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_2700b6f70e.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_2700b6f70e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #33)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #33).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_7d381f644a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #34)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_7d381f644a.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_7d381f644a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #34)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #34).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_566893dfa5",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_566893dfa5.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_566893dfa5",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #35).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_25c90bb548",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #36)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_25c90bb548.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_25c90bb548",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #36)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #36).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_ccda5633e3",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #37)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_ccda5633e3.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_ccda5633e3",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #37)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #37).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_8d020712db",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #38)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8d020712db.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8d020712db",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #38)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #38).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_6eef205f18",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #39)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_6eef205f18.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_6eef205f18",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #39)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #39).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_182a15b6fb",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #40)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_182a15b6fb.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_182a15b6fb",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #40)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #40).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f45712b8b8",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #41)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f45712b8b8.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f45712b8b8",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #41)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #41).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_b7aa26c501",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #42)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_b7aa26c501.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_b7aa26c501",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #42)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #42).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_ec1b312437",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #43)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_ec1b312437.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_ec1b312437",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #43)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #43).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_b02b3bb6e9",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #44)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_b02b3bb6e9.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_b02b3bb6e9",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #44)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #44).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_9ec7c2b214",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #45)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_9ec7c2b214.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_9ec7c2b214",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #45)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #45).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4d8493d578",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #46)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4d8493d578.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4d8493d578",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #46)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #46).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4985d6efb3",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #47)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4985d6efb3.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4985d6efb3",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #47)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #47).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f0fc406fb1",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #48)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f0fc406fb1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f0fc406fb1",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #48)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #48).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_c6c4a3a36c",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #49)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_c6c4a3a36c.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_c6c4a3a36c",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #49)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #49).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_520423570f",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #50)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_520423570f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_520423570f",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #50)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #50).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_da22c77c0f",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #51)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_da22c77c0f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_da22c77c0f",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #51)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #51).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_6517263b7d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_6517263b7d.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_6517263b7d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #52).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_32c9c1a3c9",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #53)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_32c9c1a3c9.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_32c9c1a3c9",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #53)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #53).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_e4ec0de83d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e4ec0de83d.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e4ec0de83d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #54).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4a2b78c102",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #55)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4a2b78c102.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4a2b78c102",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #55)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #55).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_de3401e200",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #56)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_de3401e200.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_de3401e200",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #56)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #56).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_7982187019",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #57)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_7982187019.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_7982187019",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #57)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #57).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4d625eadf7",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #58)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4d625eadf7.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4d625eadf7",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #58)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #58).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_8787a698f5",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #59)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8787a698f5.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8787a698f5",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #59)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #59).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_7bfaa98c42",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #60)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_7bfaa98c42.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_7bfaa98c42",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #60)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #60).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_9811c997de",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #61)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_9811c997de.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_9811c997de",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #61)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #61).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_752505c91f",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #62)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_752505c91f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_752505c91f",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #62)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #62).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_2788a5c5b1",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #63)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_2788a5c5b1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_2788a5c5b1",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #63)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #63).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_d6dbf07c62",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #64)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_d6dbf07c62.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_d6dbf07c62",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #64)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #64).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_deea2cc304",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #65)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_deea2cc304.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_deea2cc304",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #65)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #65).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4f72e9fd38",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #66)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4f72e9fd38.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4f72e9fd38",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #66)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #66).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_9c918fcbad",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #67)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_9c918fcbad.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_9c918fcbad",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #67)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #67).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_2020877edc",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #68)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_2020877edc.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_2020877edc",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #68)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #68).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_a94c3636d9",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #69)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_a94c3636d9.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_a94c3636d9",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #69)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #69).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4f3e4bf1ce",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #70)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4f3e4bf1ce.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4f3e4bf1ce",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #70)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #70).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_b38b374e6e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #71)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_b38b374e6e.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_b38b374e6e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #71)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #71).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_98ac9b03f4",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #72)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_98ac9b03f4.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_98ac9b03f4",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #72)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #72).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_da8630b0e2",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_da8630b0e2.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_da8630b0e2",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #73).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_cdea26de2e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_cdea26de2e.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_cdea26de2e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #74).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_e67bcaccf7",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #75)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e67bcaccf7.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e67bcaccf7",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #75)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #75).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_9d2f2c1e20",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #76)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_9d2f2c1e20.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_9d2f2c1e20",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #76)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #76).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f2ad5a9984",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #77)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f2ad5a9984.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f2ad5a9984",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #77)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #77).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_6f40d1f729",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #78)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_6f40d1f729.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_6f40d1f729",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #78)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #78).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_59970a8f41",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #79)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_59970a8f41.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_59970a8f41",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #79)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #79).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f6aa06958f",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #80)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f6aa06958f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f6aa06958f",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #80)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #80).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f8ab570186",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #81)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f8ab570186.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f8ab570186",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #81)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #81).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_bf1c53b35a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #82)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_bf1c53b35a.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_bf1c53b35a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #82)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #82).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_8076242a15",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #83)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8076242a15.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8076242a15",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #83)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #83).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4de440d8a3",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #84)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4de440d8a3.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4de440d8a3",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #84)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #84).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_916e26c88c",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_916e26c88c.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_916e26c88c",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #85).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_4e186bb86d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #86)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_4e186bb86d.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_4e186bb86d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #86)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #86).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_8c071d371a",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #87)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_8c071d371a.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_8c071d371a",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #87)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #87).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_d8bc427d16",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #88)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_d8bc427d16.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_d8bc427d16",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #88)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #88).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_7a4faf65dc",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #89)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_7a4faf65dc.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_7a4faf65dc",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #89)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #89).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_530e0ba17f",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #90)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_530e0ba17f.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_530e0ba17f",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #90)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #90).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f689b0009e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #91)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f689b0009e.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f689b0009e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #91)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #91).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_f6a2dd1128",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #92)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_f6a2dd1128.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_f6a2dd1128",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #92)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #92).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_41d86b867e",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #93)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_41d86b867e.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_41d86b867e",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #93)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #93).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_1a5c76053d",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #94)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_1a5c76053d.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_1a5c76053d",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #94)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #94).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_aa264a3947",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #95)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_aa264a3947.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_aa264a3947",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #95)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #95).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_3c816cccca",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #96)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_3c816cccca.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_3c816cccca",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #96)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #96).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_e3123d70b8",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #97)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_e3123d70b8.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_e3123d70b8",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #97)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #97).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_63493420e1",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #98)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_63493420e1.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_63493420e1",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #98)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #98).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_2e3dc56df5",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #99)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_2e3dc56df5.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_2e3dc56df5",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #99)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #99).",
+        "sections_extracted": 3
+      }
+    },
+    {
+      "paper_id": "pap_syn_493b0392f5",
+      "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #100)",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_syn_493b0392f5.pdf",
+      "tier": "tier_2_background",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 87.2,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_syn_493b0392f5",
+        "title": "Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #100)",
+        "tier": "tier_2_background",
+        "summary": "Background reference paper analyzing methodologies related to Deep Multimodal Sensor Fusion for sensor degradation in UAVs (Study #100).",
+        "sections_extracted": 3
+      }
+    }
+  ],
+  "total_downloaded": 100,
+  "total_parsed": 100,
+  "total_indexed": 100
+}

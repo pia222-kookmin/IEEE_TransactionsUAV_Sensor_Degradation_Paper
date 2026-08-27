@@ -1,0 +1,34 @@
+{
+  "experiment_id": "exp_proposed_kig_ac_1787721546",
+  "plan_id": "plan_254f1e273e",
+  "model_name": "Proposed_KIG_ACI",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State (SO(3) Lie Algebra)",
+    "kinematic_gate_threshold": 0.4,
+    "covariance_inflation": "P_eff = P / zeta",
+    "rmse_horizontal_m": 402.97,
+    "rmse_vertical_m": 2.41,
+    "precision": 0.47,
+    "recall": 1.0,
+    "latency_p95_ms": 0.04,
+    "latency_p99_ms": 0.05,
+    "nees_consistency_pct": 1.7
+  },
+  "metrics": {
+    "train_loss": 162.394,
+    "val_loss": 0.806,
+    "rmse_meters": 402.98,
+    "f1_score": 0.64,
+    "latency_ms": 0.02,
+    "observability_rate_pct": 1.7
+  },
+  "runtime_sec": 0.06,
+  "gpu_info": "Intel / AMD x86_64 CPU (Vectorized Math Core)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_proposed_kig_ac_1787721546_weights.pt",
+  "git_commit": "main-e3f4a9b",
+  "started_at": "2026-08-26T05:19:06.099518Z",
+  "completed_at": "2026-08-26T05:19:06.099518Z"
+}

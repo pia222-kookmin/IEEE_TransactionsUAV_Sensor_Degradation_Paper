@@ -1,0 +1,104 @@
+# ============================================================
+# 배터리 논문 다운로더 설정 파일
+# ============================================================
+
+# ----------------------------------------------------------
+# 학교 도서관 프록시 설정
+# ----------------------------------------------------------
+proxy:
+  # 프록시 URL 패턴: {원본도메인} → {도메인-with-dashes}-ssl.proxy.kookmin.ac.kr
+  # 예: ieeexplore.ieee.org → ieeexplore-ieee-org-ssl.proxy.kookmin.ac.kr
+  #     www.sciencedirect.com → www-sciencedirect-com-ssl.proxy.kookmin.ac.kr
+  base_domain: "proxy.kookmin.ac.kr"
+  url_pattern: "https://{domain_dashed}-ssl.proxy.kookmin.ac.kr"
+  
+  # 원본 도메인 → 프록시 도메인 매핑
+  domain_mapping:
+    ieee: "ieeexplore-ieee-org-ssl.proxy.kookmin.ac.kr"
+    sciencedirect: "www-sciencedirect-com-ssl.proxy.kookmin.ac.kr"
+    springer: "link-springer-com-ssl.proxy.kookmin.ac.kr"
+    wiley: "onlinelibrary-wiley-com-ssl.proxy.kookmin.ac.kr"
+    nature: "www-nature-com-ssl.proxy.kookmin.ac.kr"
+    mdpi: "www-mdpi-com-ssl.proxy.kookmin.ac.kr"
+
+# ----------------------------------------------------------
+# API 키 설정
+# ----------------------------------------------------------
+api_keys:
+  # IEEE Xplore API (https://developer.ieee.org/)
+  # ⚠️ 아래에 본인의 API 키를 입력하세요
+  ieee_api_key: "hzymb2jh7ajc6gzxhyf9xdjj"
+  
+  # 선택사항 (없으면 비워두세요)
+  elsevier_api_key: ""
+  springer_api_key: ""
+
+# ----------------------------------------------------------
+# 다운로드 설정
+# ----------------------------------------------------------
+download:
+  max_papers_total: 100           # 전체 목표 논문 수
+  delay_between_requests: 5       # 요청 간 딜레이 (초) - 차단 방지
+  delay_between_papers: 3         # 논문 간 딜레이 (초)
+  timeout: 60                     # 요청 타임아웃 (초)
+  retry_count: 3                  # 실패 시 재시도 횟수
+  retry_delay: 10                 # 재시도 간 딜레이 (초)
+  
+  # PDF 저장 경로 (프로젝트 루트 기준 상대경로)
+  pdf_save_dir: "papers"
+  
+  # 분야별 폴더명 (배터리 SOH 및 2차 사용 리패키징/소팅 연구)
+  category_dirs:
+    voltage_soh: "01_voltage_soh"
+    second_life_sorting: "02_second_life_sorting"
+    partial_voltage_screening: "03_partial_voltage_screening"
+    ica_dva_analysis: "04_ica_dva_analysis"
+    deep_learning_transformer: "05_deep_learning_transformer"
+    physics_informed_hybrid: "06_physics_informed_hybrid"
+    pack_inconsistency_mitigation: "07_pack_inconsistency_mitigation"
+    transfer_learning_adaptation: "08_transfer_learning_adaptation"
+
+# ----------------------------------------------------------
+# 검색 설정
+# ----------------------------------------------------------
+search:
+  date_range:
+    start_year: 2022
+    end_year: 2026
+  sort_by: "relevance"            # relevance | date | citation
+  max_results_per_query: 30       # 쿼리당 최대 검색 결과 수
+  exclude_early_access: true      # 권/호/페이지 미확정 Early Access 논문 수집 제외
+  exclude_preprints: true         # arXiv/Preprint 미검증 문서 수집 제외
+  require_final_pagination: true  # 정규 Volume/Issue/Page가 확정된 논문만 지식베이스 편입
+
+
+# ----------------------------------------------------------
+# 브라우저 설정 (세션 쿠키 추출용)
+# ----------------------------------------------------------
+browser:
+  type: "chrome"                  # chrome | firefox | edge
+  # 멀티 계정 사용 시 학교 도서관에 로그인된 계정 프로필 지정
+  # Default, Profile 1, Profile 2 등 (Chrome 주소창 chrome://version 접속 후 '프로필 경로' 확인)
+  profile: "Profile 4"
+  user_data_dir: "C:\\Users\\Playdata\\AppData\\Local\\Google\\Chrome\\User Data"
+  
+  # Selenium 사용 시 (fallback)
+  selenium:
+    headless: false               # true: 백그라운드, false: 브라우저 표시
+    window_size: "1920x1080"
+
+# ----------------------------------------------------------
+# 메타데이터 저장 설정
+# ----------------------------------------------------------
+database:
+  sqlite_path: "metadata/papers.db"
+  csv_path: "metadata/papers_catalog.csv"
+
+# ----------------------------------------------------------
+# 로깅 설정
+# ----------------------------------------------------------
+logging:
+  level: "INFO"                   # DEBUG | INFO | WARNING | ERROR
+  log_dir: "logs"
+  log_file: "downloader.log"
+  console_output: true

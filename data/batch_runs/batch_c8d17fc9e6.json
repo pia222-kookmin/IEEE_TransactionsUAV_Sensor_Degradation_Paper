@@ -1,0 +1,37 @@
+{
+  "run_id": "batch_c8d17fc9e6",
+  "created_at": "2026-08-25T02:33:08.198581+00:00",
+  "updated_at": "2026-08-25T02:34:42.034680+00:00",
+  "status": "completed",
+  "config": {
+    "topic_description": "sensor degradation, UAV navigation, multimodal sensor fusion",
+    "data_characteristics": "Fixed-wing UAV multimodal flight telemetry dataset: IMU, Vehicle Attitude, Airspeed, Actuator Outputs, Battery Status, Position and Velocity Ground Truth, GNSS information",
+    "target_count": 100,
+    "tier1_ratio": 0.3,
+    "max_concurrency": 5,
+    "use_local_llm": true
+  },
+  "papers": [
+    {
+      "paper_id": "pap_01a0327a0478_61bd16ce18a5",
+      "title": "AID-Guard: Stateful Authorization for Delegated Agent Effects",
+      "pdf_url": null,
+      "local_pdf_path": "data/raw/pdfs\\pap_01a0327a0478_61bd16ce18a5.pdf",
+      "tier": "tier_1_core",
+      "download_status": "downloaded",
+      "parse_status": "parsed",
+      "index_status": "indexed",
+      "overall_score": 68.6,
+      "error_message": "Indexing notice: 'RelationalMemoryStore' object has no attribute 'save_paper'",
+      "structured_data": {
+        "paper_id": "pap_01a0327a0478_61bd16ce18a5",
+        "title": "AID-Guard: Stateful Authorization for Delegated Agent Effects",
+        "tier": "tier_1_core",
+        "summary": "Fallback extraction for AID-Guard: Stateful Authorization for Delegated Agent Effects."
+      }
+    }
+  ],
+  "total_downloaded": 1,
+  "total_parsed": 1,
+  "total_indexed": 1
+}

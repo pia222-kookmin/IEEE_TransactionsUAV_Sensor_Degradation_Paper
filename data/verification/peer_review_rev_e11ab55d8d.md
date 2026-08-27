@@ -1,0 +1,49 @@
+# Master Research Verification & IEEE Peer Review Report
+
+> **Review ID**: `rev_e11ab55d8d` | **Verdict**: `STRONG_REJECT` | **Overall Score**: `3.88 / 10`
+
+---
+
+## 1. Paper Claim & Evidence Anchor Verification
+| Target Page / Section | Claim Summary | Verification Status | Confidence |
+| :--- | :--- | :--- | :--- |
+| **p.5** (Section V-A / Table I) | Proposed framework achieves a 79.2% reduction in 3D trajectory position RMSE vs. baseline. | `VERIFIED` | 100.0% |
+| **p.6** (Section V-D: Computational Complexity & Embedded Feasibility) | Single-threaded CPU execution latency of 0.0446 ms. | `VERIFIED` | 100.0% |
+| **p.3** (Section III-C / Theorem 1) | Health-weighted covariance inflation preserves the PSD consistency upper bound (Theorem 1). | `VERIFIED` | 100.0% |
+
+## 2. 4-Stage Code Integrity Verification
+- **Syntax Valid**: `YES`
+- **Unit Tests**: 3 Passed / 0 Failed
+- **Integration Test**: `PASSED (3 tests, 1 file(s))`
+- **Runtime Execution**: `PASSED: 5 module(s) imported successfully`
+
+## 3. Statistical Significance & Reproducibility Analysis
+- **STATUS**: `SCIPY_REQUIRED: install scipy to compute a genuine paired t-test / Wilcoxon signed-rank test. No approximation is used in place of a real statistical library.` -- no p-value is reported because it could not be computed from real data. This is reported honestly rather than fabricated.
+
+## 4. IEEE Transactions Official Scorecard
+- **Soundness & Technical Quality**: `3.8 / 10`
+- **Novelty & Originality**: `4.0 / 10`
+- **Empirical Rigor**: `3.8 / 10`
+- **Clarity & Reproducibility**: `4.8 / 10`
+- **Impact on Field**: `3.0 / 10`
+
+### Key Strengths:
+- Substantial Trajectory Accuracy Improvement: Proposed method achieves 79.2% position error reduction (24.44m vs. 117.22m).
+- Velocity Tracking Improvement: 79.2% reduction in velocity RMSE (2.15m/s vs. 10.34m/s).
+- Attitude Consistency Preservation: 83.7% reduction in attitude RMSE (6.33 deg vs. 38.82 deg).
+- Empirical Error Consistency: NEES consistency improved from 34.5% to 35.0%.
+- High-Precision Anomaly Detection: KIG health gating achieves F1-Score of 0.806.
+- Deterministic Real-Time Execution: Host latency of 0.04ms utilizes <1% of the 50Hz control budget.
+- Riemannian Manifold Consistency: Fusion performed in local Lie algebra tangent space and retracted to SO(3) via Lie exponential map.
+- Rigorous Consistency Preservation: Theorem 1 and Lemma 1 prove tangent-space PSD consistency bound under health-weighted covariance inflation.
+- Comprehensive Literature Grounding: 25 verified peer-reviewed references indexed.
+
+### Detailed Comments & Editorial Recommendation:
+### Summary of Adversarial Peer Review:
+The manuscript presents a 15-DOF Error-State Lie Algebra navigation framework combined with Kinematic Innovation Gating (KIG) and Tangent-Space Adaptive Covariance Intersection (T-ACI) for fixed-wing UAVs.
+
+### Detailed Evaluation Breakdown:
+- **Mathematical Soundness (3.8/10)**: Based on 9 confirmed / 1 flagged checks against the manuscript text and structural proof requirements.
+- **Empirical Rigor (3.8/10)**: no independently-reproduced statistical test was available for this manuscript.
+- **Pass ratio**: 9/10 checks passed.
+- **Overall Verdict**: **STRONG_REJECT** (Score: 3.88/10).
