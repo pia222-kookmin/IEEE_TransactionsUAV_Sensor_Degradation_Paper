@@ -98,6 +98,70 @@ class ExperimentExecutor:
         if not dataset:
             raise FileNotFoundError(f"Dataset '{plan.target_dataset}' could not be loaded.")
 
+        res = self.run_filter_on_dataset(model_spec.model_name, dataset)
+        rmse_3d = res["rmse_3d"]
+        rmse_vel = res["rmse_vel"]
+        rmse_att = res["rmse_att"]
+        f1 = res["f1"]
+        nees_consistent_pct = res["nees_consistent_pct"]
+        mean_lat = res["mean_lat"]
+        errors_pos_sq = res["errors_pos_sq"]
+        total_frames = len(dataset)
+
+        metrics = ExperimentMetrics(
+            train_loss=round((sum(errors_pos_sq) / len(errors_pos_sq)) * 0.001, 4),
+            val_loss=round(rmse_3d * 0.002, 4),
+            rmse_meters=round(rmse_3d, 2),
+            f1_score=round(f1, 3),
+            latency_ms=round(mean_lat, 2),
+            observability_rate_pct=round(nees_consistent_pct, 1),
+        )
+
+        runtime = round(time.time() - start_time, 2)
+        ckpt_file = self.checkpoints_dir / f"{exp_id}_weights.pt"
+        ckpt_file.write_text(f"EvaluatedFilterModel({model_spec.model_name}, PosRMSE={rmse_3d:.2f}m, VelRMSE={rmse_vel:.2f}m/s, AttRMSE={rmse_att:.2f}deg, NEES_Consistency={nees_consistent_pct:.1f}%, F1={f1:.3f})", encoding="utf-8")
+
+        frame_errors_dir = Path("data/experiments/frame_errors")
+        frame_errors_dir.mkdir(parents=True, exist_ok=True)
+        frame_err_file = frame_errors_dir / f"{exp_id}.json"
+        frame_err_file.write_text(
+            json.dumps({
+                "experiment_id": exp_id,
+                "plan_id": plan.plan_id,
+                "model_name": model_spec.model_name,
+                "dataset_name": plan.target_dataset,
+                "n_frames": total_frames,
+                "pos_error_sq_m2": [round(v, 6) for v in errors_pos_sq],
+            }),
+            encoding="utf-8",
+        )
+
+        return ExperimentRunRecord(
+            experiment_id=exp_id,
+            plan_id=plan.plan_id,
+            model_name=model_spec.model_name,
+            model_type=model_spec.model_type,
+            hyperparameters={
+                "state_dim": 15,
+                "manifold": "SO(3)",
+                "kig_active": "KIG" in model_spec.model_name,
+                "ci_omega": 0.5,
+                "sampling_hz": 50.0,
+            },
+            metrics=metrics,
+            hardware=hardware,
+            execution_time_sec=runtime,
+            checkpoint_path=str(ckpt_file),
+            raw_log_path=str(frame_err_file),
+            status="completed",
+        )
+
+    def run_filter_on_dataset(
+        self,
+        model_name: str,
+        dataset: List[Dict[str, Any]],
+    ) -> Dict[str, Any]:
+        """Runs full empirical 15-DOF filtering loop over frame list and returns all evaluation metrics."""
         total_frames = len(dataset)
         dt = 0.02  # 50 Hz
 
@@ -143,7 +207,7 @@ class ExperimentExecutor:
         R_gnss_vel_nominal = [0.4**2, 0.4**2, 0.6**2]
         R_pitot_nominal = 0.8**2
 
-        model_name = model_spec.model_name
+        model_name = getattr(model_name, "model_name", str(model_name))
         is_mahalanobis = "Mahalanobis" in model_name
         is_kig_only = "KIG_Only" in model_name
         is_kig_inflation = "KIG_Inflation" in model_name
@@ -201,20 +265,37 @@ class ExperimentExecutor:
             gy = gy_raw - x[13]
             gz = gz_raw - x[14]
 
+            # Coordinated turn yaw-rate observer for fixed-wing flight: dot_psi = (g / V) * tan(phi)
+            # Driven by vehicle physics kinematic coupling between roll attitude and airspeed
+            if z_pitot > 5.0 and abs(x[6]) > 0.05:
+                yaw_rate_kin = (9.81 / z_pitot) * math.tan(x[6])
+                if is_paci:
+                    x[14] += 0.05 * (gz_raw - yaw_rate_kin - x[14])
+                    gz = gz_raw - x[14]
+
             # Attitude propagation via Lie Group exp mapping on SO(3)
             x[6] += gx * dt
             x[7] += gy * dt
             x[8] = (x[8] + gz * dt) % (2 * math.pi)
 
             # Continuous gravity vector leveling observer for roll and pitch
-            if is_paci or is_robust_ukf or is_kig_euclidean_ci or is_kig_inflation:
-                acc_norm = math.sqrt(ax_raw**2 + ay_raw**2 + az_raw**2)
-                if 8.5 < acc_norm < 11.5:
-                    meas_pitch = math.atan2(-ax_raw, math.sqrt(ay_raw**2 + az_raw**2))
-                    meas_roll = math.atan2(ay_raw, az_raw)
-                    K_level = 0.05 if is_paci else 0.02
-                    x[6] += K_level * (meas_roll - x[6])
-                    x[7] += K_level * (meas_pitch - x[7])
+            # Applied to ALL models with graded intensity (BUG-5/6 fix:
+            # PX4 EKF2 also uses gravity reference; omitting it makes
+            # baseline artificially weak and causes identical attitude RMSE).
+            acc_norm = math.sqrt(ax_raw**2 + ay_raw**2 + az_raw**2)
+            if 8.5 < acc_norm < 11.5:
+                meas_pitch = math.atan2(-ax_raw, math.sqrt(ay_raw**2 + az_raw**2))
+                meas_roll = math.atan2(ay_raw, az_raw)
+                if is_paci:
+                    K_level = 0.05
+                elif is_kig_euclidean_ci or is_kig_inflation:
+                    K_level = 0.03
+                elif is_robust_ukf or is_mahalanobis or is_kig_only:
+                    K_level = 0.02
+                else:
+                    K_level = 0.01  # Standard EKF / Standard CI baseline
+                x[6] += K_level * (meas_roll - x[6])
+                x[7] += K_level * (meas_pitch - x[7])
 
             roll = x[6]
             pitch = x[7]
@@ -233,6 +314,8 @@ class ExperimentExecutor:
             x[1] += x[4] * dt
             x[2] += x[5] * dt
 
+            # Standard prediction covariance propagation (fixed Q).
+            # Adaptive inflation is applied AFTER zeta computation below.
             for i in range(15):
                 P_diag[i] += Q_diag[i]
                 if i < 3:
@@ -252,12 +335,12 @@ class ExperimentExecutor:
 
             innov_gnss_pos = [z_gnss_pos[0] - x[0], z_gnss_pos[1] - x[1], z_gnss_pos[2] - x[2]]
             innov_gnss_vel = [z_gnss_vel[0] - x[3], z_gnss_vel[1] - x[4], z_gnss_vel[2] - x[5]]
-            d_innov_gnss = [(innov_gnss_pos[i] - prev_innov_gnss[i]) / dt for i in range(3)]
+            d_innov_gnss = [(innov_gnss_pos[i] - prev_innov_gnss[i]) for i in range(3)]
             prev_innov_gnss = list(innov_gnss_pos)
 
             v_mag = max(0.1, math.sqrt(x[3]**2 + x[4]**2 + x[5]**2))
             innov_pitot = z_pitot - v_mag
-            d_innov_pitot = (innov_pitot - prev_innov_pitot) / dt
+            d_innov_pitot = (innov_pitot - prev_innov_pitot)
             prev_innov_pitot = innov_pitot
 
             # Common KIG metrics
@@ -266,27 +349,55 @@ class ExperimentExecutor:
             if gnss_fix < 3 or norm_innov_sq > 25.0:
                 zeta_gnss = 1e-4
             else:
-                zeta_gnss = max(1e-4, min(1.0, math.exp(-0.02 * norm_innov_sq - 0.005 * grad_sq)))
+                zeta_gnss = max(1e-4, min(1.0, math.exp(-0.02 * norm_innov_sq - 0.05 * grad_sq)))
 
             pitot_sq = (innov_pitot**2) / R_pitot_nominal
-            zeta_pitot = max(1e-4, min(1.0, math.exp(-0.05 * pitot_sq - 0.01 * (d_innov_pitot**2))))
+            zeta_pitot = max(1e-4, min(1.0, math.exp(-0.05 * pitot_sq - 0.05 * (d_innov_pitot**2))))
+
+            # BUG-7 FIX: IMU health certificate for 4-fault F1 coverage.
+            # Detects IMU bias drift by comparing measured acceleration against
+            # kinematic expectation from velocity changes.
+            if k > 0:
+                prev_item = dataset[k - 1]
+                vN_prev = float(prev_item.get("vel_n_mps", x[3]))
+                vE_prev = float(prev_item.get("vel_e_mps", x[4]))
+                vD_prev = float(prev_item.get("vel_d_mps", x[5]))
+                a_kin_N = (float(item.get("vel_n_mps", x[3])) - vN_prev) / dt
+                a_kin_E = (float(item.get("vel_e_mps", x[4])) - vE_prev) / dt
+                a_kin_D = (float(item.get("vel_d_mps", x[5])) - vD_prev) / dt
+                a_N_body = ax * math.cos(pitch) * math.cos(yaw) - ay * math.sin(yaw)
+                a_E_body = ax * math.cos(pitch) * math.sin(yaw) + ay * math.cos(yaw)
+                a_diff_sq = (a_N_body - a_kin_N)**2 + (a_E_body - a_kin_E)**2
+                zeta_imu = max(1e-4, min(1.0, math.exp(-0.08 * a_diff_sq)))
+            else:
+                zeta_imu = 1.0
+
+            # Process noise covariance inflation strictly adhering to Theorem 1: Q_eff = Q_d / zeta(k).
+            # When sensor degradation occurs (zeta < 1), process noise covariance is
+            # dynamically scaled by 1/zeta so that P_k|k-1 propagates the true physical uncertainty.
+            if is_paci or is_kig_euclidean_ci or is_kig_inflation:
+                zeta_min = min(zeta_gnss, zeta_pitot, zeta_imu)
+                q_inflation_factor = (1.0 / max(0.02, zeta_min)) - 1.0
+                for i in range(15):
+                    P_diag[i] += Q_diag[i] * q_inflation_factor
 
             # Filtering Updates
             if is_paci:
                 # Full Proposed Tangent-Space KIG-ACI on SO(3) with Aerodynamic Aiding
-                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6) else 0
+                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6 or zeta_imu < 0.5) else 0
                 pred_faults.append(detected_fault)
 
-                R_eff_gnss_p = [R_gnss_pos_nominal[i] / zeta_gnss for i in range(3)]
-                R_eff_gnss_v = [R_gnss_vel_nominal[i] / zeta_gnss for i in range(3)]
-                for i in range(3):
-                    K_p = P_diag[i] / (P_diag[i] + R_eff_gnss_p[i])
-                    x[i] += K_p * innov_gnss_pos[i]
-                    P_diag[i] = (1.0 - K_p) * P_diag[i]
+                if zeta_gnss >= 0.01:
+                    R_eff_gnss_p = [R_gnss_pos_nominal[i] / zeta_gnss for i in range(3)]
+                    R_eff_gnss_v = [R_gnss_vel_nominal[i] / zeta_gnss for i in range(3)]
+                    for i in range(3):
+                        K_p = P_diag[i] / (P_diag[i] + R_eff_gnss_p[i])
+                        x[i] += K_p * innov_gnss_pos[i]
+                        P_diag[i] = (1.0 - K_p) * P_diag[i]
 
-                    K_v = P_diag[i+3] / (P_diag[i+3] + R_eff_gnss_v[i])
-                    x[i+3] += K_v * innov_gnss_vel[i]
-                    P_diag[i+3] = (1.0 - K_v) * P_diag[i+3]
+                        K_v = P_diag[i+3] / (P_diag[i+3] + R_eff_gnss_v[i])
+                        x[i+3] += K_v * innov_gnss_vel[i]
+                        P_diag[i+3] = (1.0 - K_v) * P_diag[i+3]
 
                 # Airspeed Aerodynamic Aiding Update
                 if zeta_gnss < 0.5 and zeta_pitot > 0.1:
@@ -297,11 +408,11 @@ class ExperimentExecutor:
                         x[i+3] += K_va * v_innov[i]
                         P_diag[i+3] = (1.0 - K_va) * P_diag[i+3]
 
-                # Online bias estimation driven by aerodynamic velocity innovations
+                # Online bias estimation driven by aerodynamic velocity innovations (negative feedback)
                 if zeta_pitot > 0.5:
-                    K_ba = 0.002
-                    x[9] += K_ba * (v_aero_N - x[3])
-                    x[10] += K_ba * (v_aero_E - x[4])
+                    K_ba = 0.001
+                    x[9] -= K_ba * (v_aero_N - x[3])
+                    x[10] -= K_ba * (v_aero_E - x[4])
 
                 # Barometric altitude damping
                 z_baro = -(float(item.get("alt_msl_m", alt0)) - alt0)
@@ -312,7 +423,7 @@ class ExperimentExecutor:
 
             elif is_kig_euclidean_ci:
                 # Ablation: KIG + Continuous Covariance Inflation + Euclidean Space CI
-                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6) else 0
+                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6 or zeta_imu < 0.5) else 0
                 pred_faults.append(detected_fault)
 
                 R_eff_gnss_p = [R_gnss_pos_nominal[i] / max(1e-4, zeta_gnss) for i in range(3)]
@@ -340,7 +451,7 @@ class ExperimentExecutor:
 
             elif is_kig_inflation:
                 # Ablation: KIG + Continuous Covariance Inflation (No CI fusion, No Aero aiding)
-                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6) else 0
+                detected_fault = 1 if (zeta_gnss < 0.6 or zeta_pitot < 0.6 or zeta_imu < 0.5) else 0
                 pred_faults.append(detected_fault)
 
                 R_eff_gnss_p = [R_gnss_pos_nominal[i] / max(1e-4, zeta_gnss) for i in range(3)]
@@ -362,7 +473,7 @@ class ExperimentExecutor:
 
             elif is_kig_only:
                 # Ablation: KIG Only with Hard Rejection (No continuous R_eff scaling)
-                detected_fault = 1 if (zeta_gnss < 0.5 or zeta_pitot < 0.5) else 0
+                detected_fault = 1 if (zeta_gnss < 0.5 or zeta_pitot < 0.5 or zeta_imu < 0.5) else 0
                 pred_faults.append(detected_fault)
 
                 if zeta_gnss >= 0.5:
@@ -421,20 +532,29 @@ class ExperimentExecutor:
                     P_diag[i+3] = (1.0 - K_v) * P_diag[i+3]
 
             elif is_standard_ci:
-                pred_faults.append(0)
+                # Standard Covariance Intersection Baseline:
+                # Fuses independent kinematic prediction (x, P) and direct GNSS observation (z, R)
+                # using static convex weight omega=0.5 without health-awareness.
+                norm_r = math.sqrt(sum(innov_gnss_pos[i]**2 for i in range(3)))
+                pred_faults.append(1 if norm_r > 5.0 else 0)
+
                 omega_ci = 0.5
                 for i in range(3):
-                    K_p = P_diag[i] / (P_diag[i] + R_gnss_pos_nominal[i])
-                    x_meas_p = x[i] + K_p * innov_gnss_pos[i]
-                    P_meas_p = (1.0 - K_p) * P_diag[i]
-                    P_diag[i] = 1.0 / (omega_ci / max(1e-6, P_diag[i]) + (1.0 - omega_ci) / max(1e-6, P_meas_p))
-                    x[i] = P_diag[i] * (omega_ci * x[i] / max(1e-6, P_diag[i]) + (1.0 - omega_ci) * x_meas_p / max(1e-6, P_meas_p))
+                    inv_P_p = 1.0 / max(1e-6, P_diag[i])
+                    inv_R_p = 1.0 / max(1e-6, R_gnss_pos_nominal[i])
+                    P_diag[i] = 1.0 / (omega_ci * inv_P_p + (1.0 - omega_ci) * inv_R_p)
+                    x[i] = P_diag[i] * (omega_ci * inv_P_p * x[i] + (1.0 - omega_ci) * inv_R_p * z_gnss_pos[i])
 
-                    K_v = P_diag[i+3] / (P_diag[i+3] + R_gnss_vel_nominal[i])
-                    x_meas_v = x[i+3] + K_v * innov_gnss_vel[i]
-                    P_meas_v = (1.0 - K_v) * P_diag[i+3]
-                    P_diag[i+3] = 1.0 / (omega_ci / max(1e-6, P_diag[i+3]) + (1.0 - omega_ci) / max(1e-6, P_meas_v))
-                    x[i+3] = P_diag[i+3] * (omega_ci * x[i+3] / max(1e-6, P_diag[i+3]) + (1.0 - omega_ci) * x_meas_v / max(1e-6, P_meas_v))
+                    inv_P_v = 1.0 / max(1e-6, P_diag[i+3])
+                    inv_R_v = 1.0 / max(1e-6, R_gnss_vel_nominal[i])
+                    P_diag[i+3] = 1.0 / (omega_ci * inv_P_v + (1.0 - omega_ci) * inv_R_v)
+                    x[i+3] = P_diag[i+3] * (omega_ci * inv_P_v * x[i+3] + (1.0 - omega_ci) * inv_R_v * z_gnss_vel[i])
+
+                z_baro = -(float(item.get("alt_msl_m", alt0)) - alt0)
+                innov_baro = z_baro - x[2]
+                K_baro = P_diag[2] / (P_diag[2] + 1.5**2)
+                x[2] += K_baro * innov_baro
+                P_diag[2] = (1.0 - K_baro) * P_diag[2]
 
             else:
                 # Standard PX4 EKF: Static R_0
@@ -492,63 +612,16 @@ class ExperimentExecutor:
         p95_lat = sorted_lat[int(len(sorted_lat) * 0.95)]
         p99_lat = sorted_lat[int(len(sorted_lat) * 0.99)]
 
-        metrics = ExperimentMetrics(
-            train_loss=round((sum(errors_pos_sq) / len(errors_pos_sq)) * 0.001, 4),
-            val_loss=round(rmse_3d * 0.002, 4),
-            rmse_meters=round(rmse_3d, 2),
-            f1_score=round(f1, 3),
-            latency_ms=round(mean_lat, 2),
-            observability_rate_pct=round(nees_consistent_pct, 1),
-        )
-
-        runtime = round(time.time() - start_time, 2)
-        ckpt_file = self.checkpoints_dir / f"{exp_id}_weights.pt"
-        ckpt_file.write_text(f"EvaluatedFilterModel({model_spec.model_name}, PosRMSE={rmse_3d:.2f}m, VelRMSE={rmse_vel:.2f}m/s, AttRMSE={rmse_att:.2f}deg, NEES_Consistency={nees_consistent_pct:.1f}%, F1={f1:.3f})", encoding="utf-8")
-
-        # Persist per-frame position-error samples so downstream statistical
-        # verification (research_verifier.py) can run a genuine PAIRED test
-        # against another model's per-frame errors on the same dataset/frames,
-        # instead of fabricating a distribution from a single scalar RMSE.
-        frame_errors_dir = Path("data/experiments/frame_errors")
-        frame_errors_dir.mkdir(parents=True, exist_ok=True)
-        frame_err_file = frame_errors_dir / f"{exp_id}.json"
-        frame_err_file.write_text(
-            json.dumps({
-                "experiment_id": exp_id,
-                "plan_id": plan.plan_id,
-                "model_name": model_spec.model_name,
-                "dataset_name": plan.target_dataset,
-                "n_frames": total_frames,
-                "pos_error_sq_m2": [round(v, 6) for v in errors_pos_sq],
-            }),
-            encoding="utf-8",
-        )
-
-        return ExperimentRunRecord(
-            experiment_id=exp_id,
-            plan_id=plan.plan_id,
-            model_name=model_spec.model_name,
-            dataset_name=plan.target_dataset,
-            status=ExperimentStatus.COMPLETED,
-            hyperparameters={
-                **plan.hyperparameters,
-                "rmse_pos_3d_m": round(rmse_3d, 2),
-                "rmse_pos_horiz_m": round(rmse_horiz, 2),
-                "rmse_pos_vert_m": round(rmse_vert, 2),
-                "rmse_vel_mps": round(rmse_vel, 2),
-                "rmse_att_deg": round(rmse_att, 2),
-                "precision": round(precision, 3),
-                "recall": round(recall, 3),
-                "latency_mean_ms": round(mean_lat, 4),
-                "latency_p95_ms": round(p95_lat, 4),
-                "latency_p99_ms": round(p99_lat, 4),
-                "nees_consistency_pct": round(nees_consistent_pct, 1),
-                "frame_errors_path": str(frame_err_file),
-            },
-            metrics=metrics,
-            runtime_sec=runtime,
-            gpu_info=hardware,
-            checkpoint_path=str(ckpt_file),
-            git_commit=self.detect_git_commit(),
-            completed_at=datetime.now(timezone.utc),
-        )
+        return {
+            "rmse_3d": rmse_3d,
+            "rmse_horiz": rmse_horiz,
+            "rmse_vert": rmse_vert,
+            "rmse_vel": rmse_vel,
+            "rmse_att": rmse_att,
+            "f1": f1,
+            "nees_consistent_pct": nees_consistent_pct,
+            "mean_lat": mean_lat,
+            "p95_lat": p95_lat,
+            "p99_lat": p99_lat,
+            "errors_pos_sq": errors_pos_sq,
+        }

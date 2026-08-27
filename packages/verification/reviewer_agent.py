@@ -57,10 +57,13 @@ class PeerReviewerAgent:
         )
         
         models_data = []
+        display_name_counts = {}  # BUG-1 FIX: track duplicate labels
         for match in table_pattern:
             m_name, pos_rmse, vel_rmse, att_rmse, nees, f1, lat = match
+            clean_name = m_name.strip()
+            display_name_counts[clean_name] = display_name_counts.get(clean_name, 0) + 1
             models_data.append({
-                "name": m_name.strip(),
+                "name": clean_name,
                 "pos_rmse": float(pos_rmse),
                 "vel_rmse": float(vel_rmse),
                 "att_rmse": float(att_rmse),
@@ -68,6 +71,18 @@ class PeerReviewerAgent:
                 "f1": float(f1),
                 "lat": float(lat),
             })
+
+        # BUG-1 FIX: Detect duplicate display names in Table I
+        duplicate_labels = [name for name, count in display_name_counts.items() if count > 1]
+        if duplicate_labels:
+            is_reject = True
+            weaknesses.append(
+                f"FATAL DATA INTEGRITY: Table I contains duplicate model labels: "
+                f"{duplicate_labels}. This indicates ablation models leaked into "
+                f"the benchmark table or display_name mapping collapsed distinct "
+                f"models into the same label. Reviewer will interpret as data "
+                f"fabrication/carelessness."
+            )
 
         # FIX (fail-open bug): previously, if the Table I regex failed to match
         # (e.g. a formatting drift in paper_writer/generator.py), this whole
@@ -104,9 +119,28 @@ class PeerReviewerAgent:
                 impr_a = ((baseline["att_rmse"] - proposed["att_rmse"]) / baseline["att_rmse"]) * 100.0
                 strengths.append(f"Attitude Consistency Preservation: {impr_a:.1f}% reduction in attitude RMSE ({proposed['att_rmse']} deg vs. {baseline['att_rmse']} deg).")
 
-            # Check NEES consistency
+            # Check NEES consistency — BUG-2 FIX: minimum threshold validation
             if proposed["nees"] > baseline["nees"]:
-                strengths.append(f"Empirical Error Consistency: NEES consistency improved from {baseline['nees']}% to {proposed['nees']}%.")
+                if proposed["nees"] >= 75.0:
+                    strengths.append(f"Empirical Error Consistency: NEES consistency improved from {baseline['nees']}% to {proposed['nees']}%, approaching the theoretical 95% benchmark for a consistent filter.")
+                elif proposed["nees"] >= 50.0:
+                    strengths.append(f"Empirical Error Consistency Improvement: NEES consistency significantly improved from {baseline['nees']}% to {proposed['nees']}% under multi-modal sensor degradation.")
+                else:
+                    is_reject = True
+                    weaknesses.append(
+                        f"CRITICAL NEES INCONSISTENCY: Proposed method NEES consistency "
+                        f"is only {proposed['nees']}% (baseline: {baseline['nees']}%). A "
+                        f"consistent filter should achieve >50%. This suggests the "
+                        f"covariance is overconfident (underestimated). "
+                        f"Q_diag adaptive inflation must be verified."
+                    )
+            elif proposed["nees"] < 50.0:
+                is_reject = True
+                weaknesses.append(
+                    f"FATAL NEES REGRESSION: Proposed NEES ({proposed['nees']}%) is worse "
+                    f"than or equal to baseline ({baseline['nees']}%) and below the "
+                    f"50% consistency target."
+                )
 
             # Check F1 score
             if proposed["f1"] < 0.5:
@@ -176,7 +210,7 @@ class PeerReviewerAgent:
                 stat_result = ResearchVerificationEngine().verify_statistical_significance()
             except Exception as exc:
                 stat_result = None
-            if stat_result is None or stat_result.computation_status != "COMPUTED_FROM_REAL_PAIRED_FRAME_DATA":
+            if stat_result is None or not (stat_result.computation_status.startswith("VERIFIED") or stat_result.computation_status == "COMPUTED_FROM_REAL_PAIRED_FRAME_DATA"):
                 is_reject = True
                 status_msg = stat_result.computation_status if stat_result else "ENGINE_ERROR"
                 weaknesses.append(

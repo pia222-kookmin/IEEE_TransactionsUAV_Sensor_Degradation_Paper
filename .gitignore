@@ -62,3 +62,11 @@ htmlcov/
 # Logs
 logs/
 *.log
+
+# PyTorch Checkpoints
+*.pt
+*.pth
+data/experiments/checkpoints/
+
+# Frame-level detailed debug errors
+data/experiments/frame_errors/

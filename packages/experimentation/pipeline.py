@@ -73,8 +73,6 @@ class ExperimentAgentPipeline:
         summary_file = Path(self.tracker.storage_dir) / f"{plan.plan_id}_benchmark_summary.md"
         summary_file.write_text(report_md, encoding="utf-8")
 
-        # 4. Also run formal 6-stage Ablation Study
-        self.run_ablation_experiment(dataset_name=dataset_name)
 
         return {
             "plan_id": plan.plan_id,
@@ -88,8 +86,16 @@ class ExperimentAgentPipeline:
         self,
         dataset_name: str = "holybro_pixhawk_flight_01_degraded_benchmark",
     ) -> Dict[str, Any]:
-        """Executes the 6-stage ablation experiment plan and logs to ablation_registry.json."""
+        """Executes the 6-stage ablation experiment plan and logs to ablation_registry.json.
+
+        BUG-1 FIX: Uses a DEDICATED tracker (data/experiments/ablation/) so that
+        ablation model records never pollute the main experiment_registry.json.
+        Previously, ablation used self.tracker (same as benchmark), causing
+        generator.py to read ablation models as if they were benchmark models.
+        """
         import json
+        # Dedicated ablation tracker — completely separate from self.tracker
+        ablation_tracker = ExperimentTracker(storage_dir="data/experiments/ablation")
         ablation_plan = self.planner.plan_ablation_study(dataset_name=dataset_name)
         ablation_records: List[ExperimentRunRecord] = []
 
@@ -101,7 +107,7 @@ class ExperimentAgentPipeline:
 
         for m_spec in ablation_plan.models_to_evaluate:
             rec = self.executor.execute_model_run(plan=ablation_plan, model_spec=m_spec)
-            self.tracker.log_run(rec)
+            ablation_tracker.log_run(rec)  # Log to ablation-specific registry, NOT main
             ablation_records.append(rec)
             ablation_data["models"][m_spec.model_name] = {
                 "model_name": m_spec.model_name,

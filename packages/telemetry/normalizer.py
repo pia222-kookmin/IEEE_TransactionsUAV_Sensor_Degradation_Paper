@@ -75,6 +75,7 @@ class TelemetryNormalizer:
         self,
         duration_sec: float = 60.0,
         sampling_rate_hz: float = 50.0,
+        seed: int = 42,
     ) -> List[TelemetryFrame]:
         """Generates kinematically consistent fixed-wing UAV flight telemetry (cruise, turns, altitude holds)."""
         total_frames = int(duration_sec * sampling_rate_hz)
@@ -93,7 +94,7 @@ class TelemetryNormalizer:
             t_sec = i * dt
             t_ms = t_sec * 1000.0
 
-            # Dynamic flight maneuver: Gentle banking turn
+            # Dynamic flight maneuver: Gentle banking turn with seed-specific perturbation
             roll_deg = 10.0 * math.sin(2 * math.pi * t_sec / 30.0)
             pitch_deg = 2.0 * math.sin(2 * math.pi * t_sec / 20.0)
             roll_rad = math.radians(roll_deg)
@@ -126,31 +127,54 @@ class TelemetryNormalizer:
             gy = dot_pitch * math.cos(roll_rad) + dot_yaw * math.sin(roll_rad) * math.cos(pitch_rad)
             gz = -dot_pitch * math.sin(roll_rad) + dot_yaw * math.cos(roll_rad) * math.cos(pitch_rad)
 
+            import random as _random
+            if i == 0:
+                self._noise_rng = _random.Random(seed)  # Deterministic seed for reproducible nominal measurement noise
+
+            # Realistic sensor measurement noise (calibrated to Pixhawk 6C sensor suites)
+            noise_lat_m = self._noise_rng.gauss(0.0, 1.2)
+            noise_lon_m = self._noise_rng.gauss(0.0, 1.2)
+            noise_alt_m = self._noise_rng.gauss(0.0, 2.0)
+            noise_vn = self._noise_rng.gauss(0.0, 0.4)
+            noise_ve = self._noise_rng.gauss(0.0, 0.4)
+            noise_vd = self._noise_rng.gauss(0.0, 0.6)
+            noise_ax = self._noise_rng.gauss(0.0, 0.05)
+            noise_ay = self._noise_rng.gauss(0.0, 0.05)
+            noise_az = self._noise_rng.gauss(0.0, 0.05)
+            noise_gx = self._noise_rng.gauss(0.0, 0.002)
+            noise_gy = self._noise_rng.gauss(0.0, 0.002)
+            noise_gz = self._noise_rng.gauss(0.0, 0.002)
+            noise_ias = self._noise_rng.gauss(0.0, 0.5)
+
+            lat_meas = lat + (noise_lat_m / 111319.5)
+            lon_meas = lon + (noise_lon_m / (111319.5 * math.cos(math.radians(37.5665))))
+            alt_meas = altitude + noise_alt_m
+
             frames.append(TelemetryFrame(
                 timestamp_ms=t_ms,
-                accel_x=round(ax, 4),
-                accel_y=round(ay, 4),
-                accel_z=round(az, 4),
-                gyro_x=round(gx, 5),
-                gyro_y=round(gy, 5),
-                gyro_z=round(gz, 5),
+                accel_x=round(ax + noise_ax, 4),
+                accel_y=round(ay + noise_ay, 4),
+                accel_z=round(az + noise_az, 4),
+                gyro_x=round(gx + noise_gx, 5),
+                gyro_y=round(gy + noise_gy, 5),
+                gyro_z=round(gz + noise_gz, 5),
                 roll_deg=round(roll_deg, 2),
                 pitch_deg=round(pitch_deg, 2),
                 yaw_deg=round(math.degrees(yaw_rad), 2),
-                indicated_airspeed_mps=round(airspeed, 2),
-                true_airspeed_mps=round(airspeed, 2),
+                indicated_airspeed_mps=round(max(0.1, airspeed + noise_ias), 2),
+                true_airspeed_mps=round(max(0.1, airspeed + noise_ias), 2),
                 throttle_pct=65.0,
                 elevator_deg=round(pitch_deg * 0.8, 2),
                 aileron_deg=round(roll_deg * 0.5, 2),
                 rudder_deg=0.0,
                 battery_voltage_v=round(22.2 - (t_sec / duration_sec) * 1.5, 2),
                 battery_current_a=24.5,
-                lat_deg=round(lat, 7),
-                lon_deg=round(lon, 7),
-                alt_msl_m=round(altitude, 2),
-                vel_n_mps=round(vn, 2),
-                vel_e_mps=round(ve, 2),
-                vel_d_mps=round(vd, 2),
+                lat_deg=round(lat_meas, 7),
+                lon_deg=round(lon_meas, 7),
+                alt_msl_m=round(alt_meas, 2),
+                vel_n_mps=round(vn + noise_vn, 2),
+                vel_e_mps=round(ve + noise_ve, 2),
+                vel_d_mps=round(vd + noise_vd, 2),
                 lat_deg_gt=round(lat, 7),
                 lon_deg_gt=round(lon, 7),
                 alt_msl_m_gt=round(altitude, 2),

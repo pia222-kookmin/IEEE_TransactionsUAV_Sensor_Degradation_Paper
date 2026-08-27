@@ -1,0 +1,39 @@
+{
+  "experiment_id": "exp_proposed_kig_ac_1787812228",
+  "plan_id": "plan_9b21c346d2",
+  "model_name": "Proposed_KIG_ACI",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State (SO(3) Lie Algebra)",
+    "kinematic_gate_threshold": 0.4,
+    "covariance_inflation": "P_eff = P / zeta",
+    "rmse_pos_3d_m": 37.85,
+    "rmse_pos_horiz_m": 37.7,
+    "rmse_pos_vert_m": 3.41,
+    "rmse_vel_mps": 4.46,
+    "rmse_att_deg": 13.72,
+    "precision": 0.833,
+    "recall": 0.999,
+    "latency_mean_ms": 0.0232,
+    "latency_p95_ms": 0.0339,
+    "latency_p99_ms": 0.0506,
+    "nees_consistency_pct": 63.4,
+    "frame_errors_path": "data\\experiments\\frame_errors\\exp_proposed_kig_ac_1787812228.json"
+  },
+  "metrics": {
+    "train_loss": 1.4328,
+    "val_loss": 0.0757,
+    "rmse_meters": 37.85,
+    "f1_score": 0.908,
+    "latency_ms": 0.02,
+    "observability_rate_pct": 63.4
+  },
+  "runtime_sec": 0.07,
+  "gpu_info": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (CPU-only, no CUDA device detected)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_proposed_kig_ac_1787812228_weights.pt",
+  "git_commit": "80bd338-dirty",
+  "started_at": "2026-08-27T06:30:28.723943Z",
+  "completed_at": "2026-08-27T06:30:28.723943Z"
+}

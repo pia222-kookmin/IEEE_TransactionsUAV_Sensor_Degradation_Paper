@@ -1,60 +1,60 @@
 {
-  "plan_id": "plan_ablation_d9bedef623",
+  "plan_id": "plan_ablation_e82fc5c0e6",
   "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
   "models": {
     "Standard_ESKF": {
       "model_name": "Standard_ESKF",
-      "rmse_pos_3d": 117.22,
+      "rmse_pos_3d": 117.38,
       "rmse_vel": 10.34,
-      "rmse_att_deg": 38.82,
-      "f1_score": 0.443,
-      "latency_ms": 0.03,
-      "nees_consistency_pct": 34.5
+      "rmse_att_deg": 15.07,
+      "f1_score": 0.461,
+      "latency_ms": 0.02,
+      "nees_consistency_pct": 34.9
     },
     "ESKF_Mahalanobis": {
       "model_name": "ESKF_Mahalanobis",
-      "rmse_pos_3d": 60.95,
-      "rmse_vel": 6.07,
-      "rmse_att_deg": 38.82,
-      "f1_score": 0.571,
+      "rmse_pos_3d": 34.56,
+      "rmse_vel": 4.31,
+      "rmse_att_deg": 9.36,
+      "f1_score": 0.586,
       "latency_ms": 0.02,
-      "nees_consistency_pct": 34.5
+      "nees_consistency_pct": 27.5
     },
     "ESKF_KIG_Only": {
       "model_name": "ESKF_KIG_Only",
-      "rmse_pos_3d": 12.59,
-      "rmse_vel": 3.57,
-      "rmse_att_deg": 38.82,
-      "f1_score": 0.805,
+      "rmse_pos_3d": 13.04,
+      "rmse_vel": 3.55,
+      "rmse_att_deg": 9.36,
+      "f1_score": 0.909,
       "latency_ms": 0.02,
-      "nees_consistency_pct": 34.5
+      "nees_consistency_pct": 20.8
     },
     "ESKF_KIG_Inflation": {
       "model_name": "ESKF_KIG_Inflation",
-      "rmse_pos_3d": 15.95,
-      "rmse_vel": 3.71,
-      "rmse_att_deg": 9.39,
-      "f1_score": 0.806,
+      "rmse_pos_3d": 91.06,
+      "rmse_vel": 8.95,
+      "rmse_att_deg": 7.51,
+      "f1_score": 0.909,
       "latency_ms": 0.02,
-      "nees_consistency_pct": 34.5
+      "nees_consistency_pct": 65.6
     },
     "ESKF_KIG_Euclidean_CI": {
       "model_name": "ESKF_KIG_Euclidean_CI",
-      "rmse_pos_3d": 344.09,
-      "rmse_vel": 12.05,
-      "rmse_att_deg": 9.39,
+      "rmse_pos_3d": 451.96,
+      "rmse_vel": 17.44,
+      "rmse_att_deg": 7.51,
       "f1_score": 0.909,
-      "latency_ms": 0.03,
-      "nees_consistency_pct": 0.6
+      "latency_ms": 0.02,
+      "nees_consistency_pct": 0.4
     },
     "Proposed_Full_T_ACI": {
       "model_name": "Proposed_Full_T_ACI",
-      "rmse_pos_3d": 24.44,
-      "rmse_vel": 2.15,
-      "rmse_att_deg": 6.33,
-      "f1_score": 0.806,
-      "latency_ms": 0.05,
-      "nees_consistency_pct": 35.0
+      "rmse_pos_3d": 37.85,
+      "rmse_vel": 4.46,
+      "rmse_att_deg": 13.72,
+      "f1_score": 0.908,
+      "latency_ms": 0.01,
+      "nees_consistency_pct": 63.4
     }
   }
 }

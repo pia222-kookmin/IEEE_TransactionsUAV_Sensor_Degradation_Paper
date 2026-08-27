@@ -1,0 +1,39 @@
+{
+  "experiment_id": "exp_eskf_mahalanobi_1787812228",
+  "plan_id": "plan_ablation_e82fc5c0e6",
+  "model_name": "ESKF_Mahalanobis",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State",
+    "kinematic_gate_threshold": 0.4,
+    "manifold": "SO(3) Lie Algebra vs. Euclidean Vector Space",
+    "rmse_pos_3d_m": 34.56,
+    "rmse_pos_horiz_m": 34.4,
+    "rmse_pos_vert_m": 3.34,
+    "rmse_vel_mps": 4.31,
+    "rmse_att_deg": 9.36,
+    "precision": 0.988,
+    "recall": 0.417,
+    "latency_mean_ms": 0.0175,
+    "latency_p95_ms": 0.022,
+    "latency_p99_ms": 0.0478,
+    "nees_consistency_pct": 27.5,
+    "frame_errors_path": "data\\experiments\\frame_errors\\exp_eskf_mahalanobi_1787812228.json"
+  },
+  "metrics": {
+    "train_loss": 1.1942,
+    "val_loss": 0.0691,
+    "rmse_meters": 34.56,
+    "f1_score": 0.586,
+    "latency_ms": 0.02,
+    "observability_rate_pct": 27.5
+  },
+  "runtime_sec": 0.06,
+  "gpu_info": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (CPU-only, no CUDA device detected)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_eskf_mahalanobi_1787812228_weights.pt",
+  "git_commit": "80bd338-dirty",
+  "started_at": "2026-08-27T06:30:29.218855Z",
+  "completed_at": "2026-08-27T06:30:29.218855Z"
+}

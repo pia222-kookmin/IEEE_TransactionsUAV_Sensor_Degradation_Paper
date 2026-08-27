@@ -862,20 +862,35 @@ def plan_experiment_command(dataset_name: str = "holybro_pixhawk_flight_01_degra
     print("=" * 70 + "\n")
 
 
-def run_experiment_pipeline_command(dataset_name: str = "holybro_pixhawk_flight_01_degraded_benchmark"):
-    """Executes end-to-end multi-model experiment pipeline."""
+def run_experiment_pipeline_command(dataset_name: str = "holybro_pixhawk_flight_01_degraded_benchmark") -> Dict[str, Any]:
+    """Executes end-to-end multi-model experiment pipeline with automatic stale artifact cleanup."""
     from packages.experimentation.pipeline import ExperimentAgentPipeline
+    import glob
     print("\n" + "=" * 70)
     print("  AUTONOMOUS EXPERIMENT EXECUTION & BENCHMARK (Phase 12)")
     print("=" * 70)
+
+    # Clean old run artifacts to guarantee fresh evaluation without stale references
+    for pattern in ["data/experiments/runs/*.json", "data/experiments/frame_errors/*.json"]:
+        for f in glob.glob(pattern):
+            try:
+                os.remove(f)
+            except Exception:
+                pass
+
     pipe = ExperimentAgentPipeline()
     res = pipe.run_benchmark_experiment(dataset_name=dataset_name)
-    print(f"[+] Experiment Benchmark Completed!")
-    print(f"[+] Evaluated Models: {res['total_models']}")
-    print(f"[+] Top Performing Model: {res['best_model']}")
-    print(f"[+] SOTA Error Reduction: {res['rmse_improvement_pct']}% vs baseline")
+    print(f"[+] Benchmark Suite Completed: {res['total_models']} models evaluated")
+    print(f"[+] Top Performing Model: {res['best_model']} ({res['rmse_improvement_pct']}% reduction)")
+
+    # Also execute full 6-stage ablation to separate ablation registry
+    print(f"[*] Running 6-Stage Modular Ablation Study...")
+    pipe.run_ablation_experiment(dataset_name=dataset_name)
+    print(f"[+] Ablation Study Completed (logged to ablation_registry.json)")
+
     print(f"[+] Benchmark Summary Report: {res['report_path']}")
     print("=" * 70 + "\n")
+    return res
 
 
 def list_experiments_command():
@@ -1025,11 +1040,8 @@ def run_autonomous_research_os_command(
 
     # Step 4: Autonomous Multi-Model PyTorch GPU Experiment Benchmark
     print("\n[4/6] 15-DOF 필터 다중 모델 벤치마크 실험 수행 및 실측 오차/지연시간 측정 시작...")
-    run_experiment_pipeline_command(dataset_name="holybro_pixhawk_flight_01_degraded_benchmark")
-
-    # Step 5: Resolve Plan ID dynamically
-    latest_plans = sorted(glob.glob("data/experiments/plan_*.json"))
-    target_plan_id = Path(latest_plans[-1]).stem if latest_plans else None
+    exp_res = run_experiment_pipeline_command(dataset_name="holybro_pixhawk_flight_01_degraded_benchmark")
+    target_plan_id = exp_res.get("plan_id")
 
     # Step 5: 100% Data-Bound IEEE Paper Generation
     print("\n[5/6] 실측 데이터 기반 정식 IEEE Transactions 논문 및 대화형 HTML 대시보드 생성...")

@@ -1,0 +1,39 @@
+{
+  "experiment_id": "exp_proposed_full_t_1787806992",
+  "plan_id": "plan_ablation_033558a3ce",
+  "model_name": "Proposed_Full_T_ACI",
+  "dataset_name": "holybro_pixhawk_flight_01_degraded_benchmark",
+  "status": "completed",
+  "hyperparameters": {
+    "dt_sec": 0.02,
+    "filter_order": "15-DOF Error State",
+    "kinematic_gate_threshold": 0.4,
+    "manifold": "SO(3) Lie Algebra vs. Euclidean Vector Space",
+    "rmse_pos_3d_m": 25.6,
+    "rmse_pos_horiz_m": 25.56,
+    "rmse_pos_vert_m": 1.47,
+    "rmse_vel_mps": 2.09,
+    "rmse_att_deg": 6.33,
+    "precision": 0.999,
+    "recall": 0.803,
+    "latency_mean_ms": 0.0317,
+    "latency_p95_ms": 0.0382,
+    "latency_p99_ms": 0.0517,
+    "nees_consistency_pct": 67.0,
+    "frame_errors_path": "data\\experiments\\frame_errors\\exp_proposed_full_t_1787806992.json"
+  },
+  "metrics": {
+    "train_loss": 0.6554,
+    "val_loss": 0.0512,
+    "rmse_meters": 25.6,
+    "f1_score": 0.89,
+    "latency_ms": 0.03,
+    "observability_rate_pct": 67.0
+  },
+  "runtime_sec": 0.1,
+  "gpu_info": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel (CPU-only, no CUDA device detected)",
+  "checkpoint_path": "data\\experiments\\checkpoints\\exp_proposed_full_t_1787806992_weights.pt",
+  "git_commit": "80bd338-dirty",
+  "started_at": "2026-08-27T05:03:12.471434Z",
+  "completed_at": "2026-08-27T05:03:12.471434Z"
+}
